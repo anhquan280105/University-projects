@@ -1,0 +1,54 @@
+{
+  "dataset_repository": "IWSLT/iwslt2017",
+  "dataset_config": "iwslt2017-en-de",
+  "huggingface_repository_current_commit_sha": "c18a4f81a47ae6fa079fe9d32db288ddde38451d",
+  "commit_lookup_error": null,
+  "datasets_library_version": "2.19.2",
+  "huggingface_hub_version": "1.33.0",
+  "python_version": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "platform": "Linux-6.6.122+-x86_64-with-glibc2.39",
+  "verification_time_utc": "2026-10-24T08:00:25.146861+00:00",
+  "verification_scope": "So sánh từng bản ghi JSONL đã lưu với dataset được tải trong phiên Colab này.",
+  "results": {
+    "train": {
+      "source_dataset_rows": 206112,
+      "saved_jsonl_rows": 206112,
+      "row_count_matches": true,
+      "mismatched_records": 0,
+      "first_mismatch_line": null,
+      "invalid_json_lines": 0,
+      "records_missing_en_or_de": 0,
+      "records_with_empty_translation": 0,
+      "file_size_bytes": 48850104,
+      "sha256": "163c928411d53d527435c5a1ddaab7fcd159afe2684963782fda87bf0e1d0740",
+      "exact_match_to_loaded_dataset": true
+    },
+    "validation": {
+      "source_dataset_rows": 888,
+      "saved_jsonl_rows": 888,
+      "row_count_matches": true,
+      "mismatched_records": 0,
+      "first_mismatch_line": null,
+      "invalid_json_lines": 0,
+      "records_missing_en_or_de": 0,
+      "records_with_empty_translation": 0,
+      "file_size_bytes": 237804,
+      "sha256": "a93ce54865e69cb9d07845f854eafc2c6717f130e6fcb42d4458991431e05f59",
+      "exact_match_to_loaded_dataset": true
+    },
+    "test": {
+      "source_dataset_rows": 8079,
+      "saved_jsonl_rows": 8079,
+      "row_count_matches": true,
+      "mismatched_records": 0,
+      "first_mismatch_line": null,
+      "invalid_json_lines": 0,
+      "records_missing_en_or_de": 0,
+      "records_with_empty_translation": 0,
+      "file_size_bytes": 1853530,
+      "sha256": "45a69654a759953031d17f3f3d76761fc782ea6111915e008340688ffd558429",
+      "exact_match_to_loaded_dataset": true
+    }
+  },
+  "all_splits_exact_match": true
+}

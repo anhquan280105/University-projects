@@ -1,0 +1,583 @@
+{
+  "member": "nhung",
+  "backup_stage": "B5",
+  "created_at": "2026-11-13T17:47:29",
+  "source_shortcut": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source",
+  "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5",
+  "scope": {
+    "directories": [
+      "configs",
+      "src",
+      "notebook",
+      "checkpoints/lstm_no_attention_nhung_official",
+      "results/train_logs/lstm_no_attention_nhung_official",
+      "results/validation/lstm_no_attention_nhung_official"
+    ],
+    "feature_files": [
+      "data/features/feature_config.json",
+      "data/features/vocab_en.json",
+      "data/features/vocab_de.json",
+      "data/features/train_encoded.jsonl",
+      "data/features/validation_encoded.jsonl"
+    ],
+    "root_files": [
+      "train.py",
+      "evaluate_validation.py",
+      "README.txt",
+      "review_diff.txt"
+    ]
+  },
+  "summary": {
+    "copied_files": 41,
+    "identical_files_skipped": 0,
+    "conflict_files": 0,
+    "missing_items": 2,
+    "verified_sha256_pass": 41,
+    "verified_sha256_fail": 0,
+    "destination_file_count": 41,
+    "destination_total_bytes": 1874192982
+  },
+  "copied": [
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/configs/transformer.yaml",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/configs/transformer.yaml",
+      "relative_path": "configs/transformer.yaml",
+      "sha256": "02dbb90f96450267a227011db16b167aa9a0d3c8fa6f87ecdeda7be6579062a3",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/configs/lstm_attention.yaml",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/configs/lstm_attention.yaml",
+      "relative_path": "configs/lstm_attention.yaml",
+      "sha256": "a1d7aafb92694723a4264b64453da7f3e52d38735726dd7bc35359ca0cf5d85b",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/configs/lstm_no_attention.yaml",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/configs/lstm_no_attention.yaml",
+      "relative_path": "configs/lstm_no_attention.yaml",
+      "sha256": "578ae354fdd63cff9e41336ce735d708457c561f53b80728dc945dd1beb4a863",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/src/train_backup.py",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/src/train_backup.py",
+      "relative_path": "src/train_backup.py",
+      "sha256": "081ebeb263e3b0e3a144efc09c7c44b58a48771f3aa88289f150252a091f1e98",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/src/test_data_loader.py",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/src/test_data_loader.py",
+      "relative_path": "src/test_data_loader.py",
+      "sha256": "8ecca2185649990c1cb3520faece369a48842885599f70e54b9073c5c3500836",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/src/data_loader.py",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/src/data_loader.py",
+      "relative_path": "src/data_loader.py",
+      "sha256": "757bfcbb5eedb6536679d984f411dafbfe9fd485613e7edc37b6ca5fe617f016",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/src/train.py.bak",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/src/train.py.bak",
+      "relative_path": "src/train.py.bak",
+      "sha256": "8fe5ce56af85fb5ef4a0bb115382493f482b752b1f29b193b9972cfc15b82331",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/src/train.py",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/src/train.py",
+      "relative_path": "src/train.py",
+      "sha256": "b82e57f7597a44e5524905355f7934f97964ff57907689770322e46d9f91ac61",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/src/__pycache__/__init__.cpython-313.pyc",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/src/__pycache__/__init__.cpython-313.pyc",
+      "relative_path": "src/__pycache__/__init__.cpython-313.pyc",
+      "sha256": "57ce47674789514eca1e2f8c8cd02f3c600fa5e43334b6b0e58696e51ee6f5f3",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/src/__pycache__/train_transformer.cpython-313.pyc",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/src/__pycache__/train_transformer.cpython-313.pyc",
+      "relative_path": "src/__pycache__/train_transformer.cpython-313.pyc",
+      "sha256": "e1b48ec7aa558575f49e601b3587a702536afd84952aaf699f8b5132ad1d9821",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/src/__pycache__/data_loader.cpython-311.pyc",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/src/__pycache__/data_loader.cpython-311.pyc",
+      "relative_path": "src/__pycache__/data_loader.cpython-311.pyc",
+      "sha256": "573b1dd7874372c7c84c3546c9543a3c0274e0eb4638a6856780250761840f85",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/src/__pycache__/test_data_loader.cpython-311.pyc",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/src/__pycache__/test_data_loader.cpython-311.pyc",
+      "relative_path": "src/__pycache__/test_data_loader.cpython-311.pyc",
+      "sha256": "38ae3b3d4d6de41b043d071bfe41b0b0536b9f780aac11678cdeb119107be7aa",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/src/__pycache__/train.cpython-311.pyc",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/src/__pycache__/train.cpython-311.pyc",
+      "relative_path": "src/__pycache__/train.cpython-311.pyc",
+      "sha256": "57f96b47de8a97dfa20956c3aca3cfa24658a73c46610e88c9cc9317059c72e2",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/src/__pycache__/data_loader.cpython-313.pyc",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/src/__pycache__/data_loader.cpython-313.pyc",
+      "relative_path": "src/__pycache__/data_loader.cpython-313.pyc",
+      "sha256": "860f61d2adca1e03113710ae71a8b834079bfdffaa05cebc314951bea19edf74",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/src/models/transformer.py",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/src/models/transformer.py",
+      "relative_path": "src/models/transformer.py",
+      "sha256": "6e65d61730df834f88d2ced3e0d0807e6fa3b44af6adf03ad7e5871431fb1967",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/src/models/__init__.py",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/src/models/__init__.py",
+      "relative_path": "src/models/__init__.py",
+      "sha256": "c322ea2994415eddb8058439f5774fa199d13b632a72d1ccc3963ed623d64897",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/src/models/seq2seq_lstm.py",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/src/models/seq2seq_lstm.py",
+      "relative_path": "src/models/seq2seq_lstm.py",
+      "sha256": "3a4cdad69712c400c5d95a42f6b1b0c798ee1cfd6ecdd68447d90b18461768ea",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/src/models/__pycache__/__init__.cpython-311.pyc",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/src/models/__pycache__/__init__.cpython-311.pyc",
+      "relative_path": "src/models/__pycache__/__init__.cpython-311.pyc",
+      "sha256": "bd6a206bc8ad5a6a06994296f231f015b3a81a61e333dc6041cafe2f4a6523ef",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/src/models/__pycache__/transformer.cpython-311.pyc",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/src/models/__pycache__/transformer.cpython-311.pyc",
+      "relative_path": "src/models/__pycache__/transformer.cpython-311.pyc",
+      "sha256": "3908aed594376702bc6d2f00e8fdfeb08cdc72cec5685484ccb1cf3eed36d658",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/src/models/__pycache__/seq2seq_lstm.cpython-311.pyc",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/src/models/__pycache__/seq2seq_lstm.cpython-311.pyc",
+      "relative_path": "src/models/__pycache__/seq2seq_lstm.cpython-311.pyc",
+      "sha256": "0eaa19fd0be01444cb8b2ef77997ca505a1c0a9df5653d7b0662d615a58f2bab",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/src/models/__pycache__/seq2seq_lstm.cpython-313.pyc",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/src/models/__pycache__/seq2seq_lstm.cpython-313.pyc",
+      "relative_path": "src/models/__pycache__/seq2seq_lstm.cpython-313.pyc",
+      "sha256": "4dfc80d48d3a4bad3d64e7868b3e3de288250c59dc66c470dd4c395e13240a0f",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/src/models/__pycache__/transformer.cpython-313.pyc",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/src/models/__pycache__/transformer.cpython-313.pyc",
+      "relative_path": "src/models/__pycache__/transformer.cpython-313.pyc",
+      "sha256": "594908c75eb757950ec440a0701270957b28a96927b7f382163c6fbb31e06ed3",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/src/models/__pycache__/__init__.cpython-313.pyc",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/src/models/__pycache__/__init__.cpython-313.pyc",
+      "relative_path": "src/models/__pycache__/__init__.cpython-313.pyc",
+      "sha256": "0150bd61c6451f3aaa37bccffedfdfb24b24ec5d9aabe6c341e101fe6ea27263",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/notebook/Transformer_Main_Final_Verification.ipynb",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/notebook/Transformer_Main_Final_Verification.ipynb",
+      "relative_path": "notebook/Transformer_Main_Final_Verification.ipynb",
+      "sha256": "1ddd67c0aa97e694fe68ea2736bd32ee5955c414411d56994825e6ff27446c56",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/notebook/B5_Khai_Seq2Seq_Bahdanau_Official.ipynb",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/notebook/B5_Khai_Seq2Seq_Bahdanau_Official.ipynb",
+      "relative_path": "notebook/B5_Khai_Seq2Seq_Bahdanau_Official.ipynb",
+      "sha256": "be720de7dd1f7786a1cb893f6a706e04c3a46583423c7d97408176a40cecadc5",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/notebook/Backup_Nhung_Project_To_Member_Folder.ipynb",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/notebook/Backup_Nhung_Project_To_Member_Folder.ipynb",
+      "relative_path": "notebook/Backup_Nhung_Project_To_Member_Folder.ipynb",
+      "sha256": "991b024c678d0135c0f84e88a16b28859519774a1c17161cae842473b51973be",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/checkpoints/lstm_no_attention_nhung_official/best.pt",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/checkpoints/lstm_no_attention_nhung_official/best.pt",
+      "relative_path": "checkpoints/lstm_no_attention_nhung_official/best.pt",
+      "sha256": "c3c90bd2f2f03d947ab6fa6e9354a5d63719f198d5d796a2128f3fb12ccf036f",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/checkpoints/lstm_no_attention_nhung_official/last.pt",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/checkpoints/lstm_no_attention_nhung_official/last.pt",
+      "relative_path": "checkpoints/lstm_no_attention_nhung_official/last.pt",
+      "sha256": "7c56d1620b8a18d0c93425dd2d781c8aa3cf9d9353ce34dd6516ee8791d6bb92",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/checkpoints/lstm_no_attention_nhung_official/smoke/last.pt",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/checkpoints/lstm_no_attention_nhung_official/smoke/last.pt",
+      "relative_path": "checkpoints/lstm_no_attention_nhung_official/smoke/last.pt",
+      "sha256": "0af80c2f496ae337180b9da1c8ee72fe302ae3dfe6d7930841986dba4f5c0134",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/checkpoints/lstm_no_attention_nhung_official/smoke/best.pt",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/checkpoints/lstm_no_attention_nhung_official/smoke/best.pt",
+      "relative_path": "checkpoints/lstm_no_attention_nhung_official/smoke/best.pt",
+      "sha256": "29a1d5b502ad819f98a0ee4b32fd668eaf47dd795bd9bf382b271e4f16aad9f3",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/results/validation/lstm_no_attention_nhung_official/translations_validation.csv",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/results/validation/lstm_no_attention_nhung_official/translations_validation.csv",
+      "relative_path": "results/validation/lstm_no_attention_nhung_official/translations_validation.csv",
+      "sha256": "e68f8959d9b26ef226ce1905293b11dd12311e7eb00a5cae3ff822c8b708c256",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/results/validation/lstm_no_attention_nhung_official/metrics_validation.json",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/results/validation/lstm_no_attention_nhung_official/metrics_validation.json",
+      "relative_path": "results/validation/lstm_no_attention_nhung_official/metrics_validation.json",
+      "sha256": "9c33597c4ca05ce82e0137f63d3b49bd63543b678251de95241f3412e49ab00e",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/results/validation/lstm_no_attention_nhung_official/summary_validation.md",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/results/validation/lstm_no_attention_nhung_official/summary_validation.md",
+      "relative_path": "results/validation/lstm_no_attention_nhung_official/summary_validation.md",
+      "sha256": "48fc130312b0d7973c10bc2bae005c2a638bbb6adc5d7df6c05dfe14b831e639",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/data/features/feature_config.json",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/data/features/feature_config.json",
+      "relative_path": "data/features/feature_config.json",
+      "sha256": "a35467e12d1c6dcc1df2eac88ba8b143254fca6872ee1cbe45704cde8ef16a60",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/data/features/vocab_en.json",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/data/features/vocab_en.json",
+      "relative_path": "data/features/vocab_en.json",
+      "sha256": "84f224145eb55c3bcb63b9ce6170f14b97c05eb3a0d8a6cee08e7956dbf9fe45",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/data/features/vocab_de.json",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/data/features/vocab_de.json",
+      "relative_path": "data/features/vocab_de.json",
+      "sha256": "27ff05406bb0e1cb965cdb7d95512eec782dabb7135da30fc9f0d959dc9be13e",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/data/features/train_encoded.jsonl",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/data/features/train_encoded.jsonl",
+      "relative_path": "data/features/train_encoded.jsonl",
+      "sha256": "8a6c4297e506d5ba6c8af5830951fc4021bf1ba5fbc74ed6546c9f21cdc1fdfb",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/data/features/validation_encoded.jsonl",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/data/features/validation_encoded.jsonl",
+      "relative_path": "data/features/validation_encoded.jsonl",
+      "sha256": "1099c02e940549e2843402c2d1b95ae5c10378819695789230f5e0aa4ac315ef",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/evaluate_validation.py",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/evaluate_validation.py",
+      "relative_path": "evaluate_validation.py",
+      "sha256": "1905cc746fa8b793ddef8e33218fcf04b2e73dfe94a9ae50923c7f84c9661efd",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/README.txt",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/README.txt",
+      "relative_path": "README.txt",
+      "sha256": "162b37cef4394ac655ac6581c4ffc2e0dcd3aa6e113d67e47a7bcaf2e78e8378",
+      "status": "COPIED"
+    },
+    {
+      "source": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/NMT_Nhung_Source/review_diff.txt",
+      "destination": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/nhung/original/B5/review_diff.txt",
+      "relative_path": "review_diff.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "COPIED"
+    }
+  ],
+  "skipped": [],
+  "conflicts": [],
+  "missing": [
+    "results/train_logs/lstm_no_attention_nhung_official/",
+    "train.py"
+  ],
+  "verification": [
+    {
+      "relative_path": "configs/transformer.yaml",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "02dbb90f96450267a227011db16b167aa9a0d3c8fa6f87ecdeda7be6579062a3"
+    },
+    {
+      "relative_path": "configs/lstm_attention.yaml",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "a1d7aafb92694723a4264b64453da7f3e52d38735726dd7bc35359ca0cf5d85b"
+    },
+    {
+      "relative_path": "configs/lstm_no_attention.yaml",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "578ae354fdd63cff9e41336ce735d708457c561f53b80728dc945dd1beb4a863"
+    },
+    {
+      "relative_path": "src/train_backup.py",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "081ebeb263e3b0e3a144efc09c7c44b58a48771f3aa88289f150252a091f1e98"
+    },
+    {
+      "relative_path": "src/test_data_loader.py",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "8ecca2185649990c1cb3520faece369a48842885599f70e54b9073c5c3500836"
+    },
+    {
+      "relative_path": "src/data_loader.py",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "757bfcbb5eedb6536679d984f411dafbfe9fd485613e7edc37b6ca5fe617f016"
+    },
+    {
+      "relative_path": "src/train.py.bak",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "8fe5ce56af85fb5ef4a0bb115382493f482b752b1f29b193b9972cfc15b82331"
+    },
+    {
+      "relative_path": "src/train.py",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "b82e57f7597a44e5524905355f7934f97964ff57907689770322e46d9f91ac61"
+    },
+    {
+      "relative_path": "src/__pycache__/__init__.cpython-313.pyc",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "57ce47674789514eca1e2f8c8cd02f3c600fa5e43334b6b0e58696e51ee6f5f3"
+    },
+    {
+      "relative_path": "src/__pycache__/train_transformer.cpython-313.pyc",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "e1b48ec7aa558575f49e601b3587a702536afd84952aaf699f8b5132ad1d9821"
+    },
+    {
+      "relative_path": "src/__pycache__/data_loader.cpython-311.pyc",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "573b1dd7874372c7c84c3546c9543a3c0274e0eb4638a6856780250761840f85"
+    },
+    {
+      "relative_path": "src/__pycache__/test_data_loader.cpython-311.pyc",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "38ae3b3d4d6de41b043d071bfe41b0b0536b9f780aac11678cdeb119107be7aa"
+    },
+    {
+      "relative_path": "src/__pycache__/train.cpython-311.pyc",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "57f96b47de8a97dfa20956c3aca3cfa24658a73c46610e88c9cc9317059c72e2"
+    },
+    {
+      "relative_path": "src/__pycache__/data_loader.cpython-313.pyc",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "860f61d2adca1e03113710ae71a8b834079bfdffaa05cebc314951bea19edf74"
+    },
+    {
+      "relative_path": "src/models/transformer.py",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "6e65d61730df834f88d2ced3e0d0807e6fa3b44af6adf03ad7e5871431fb1967"
+    },
+    {
+      "relative_path": "src/models/__init__.py",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "c322ea2994415eddb8058439f5774fa199d13b632a72d1ccc3963ed623d64897"
+    },
+    {
+      "relative_path": "src/models/seq2seq_lstm.py",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "3a4cdad69712c400c5d95a42f6b1b0c798ee1cfd6ecdd68447d90b18461768ea"
+    },
+    {
+      "relative_path": "src/models/__pycache__/__init__.cpython-311.pyc",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "bd6a206bc8ad5a6a06994296f231f015b3a81a61e333dc6041cafe2f4a6523ef"
+    },
+    {
+      "relative_path": "src/models/__pycache__/transformer.cpython-311.pyc",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "3908aed594376702bc6d2f00e8fdfeb08cdc72cec5685484ccb1cf3eed36d658"
+    },
+    {
+      "relative_path": "src/models/__pycache__/seq2seq_lstm.cpython-311.pyc",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "0eaa19fd0be01444cb8b2ef77997ca505a1c0a9df5653d7b0662d615a58f2bab"
+    },
+    {
+      "relative_path": "src/models/__pycache__/seq2seq_lstm.cpython-313.pyc",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "4dfc80d48d3a4bad3d64e7868b3e3de288250c59dc66c470dd4c395e13240a0f"
+    },
+    {
+      "relative_path": "src/models/__pycache__/transformer.cpython-313.pyc",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "594908c75eb757950ec440a0701270957b28a96927b7f382163c6fbb31e06ed3"
+    },
+    {
+      "relative_path": "src/models/__pycache__/__init__.cpython-313.pyc",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "0150bd61c6451f3aaa37bccffedfdfb24b24ec5d9aabe6c341e101fe6ea27263"
+    },
+    {
+      "relative_path": "notebook/Transformer_Main_Final_Verification.ipynb",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "1ddd67c0aa97e694fe68ea2736bd32ee5955c414411d56994825e6ff27446c56"
+    },
+    {
+      "relative_path": "notebook/B5_Khai_Seq2Seq_Bahdanau_Official.ipynb",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "be720de7dd1f7786a1cb893f6a706e04c3a46583423c7d97408176a40cecadc5"
+    },
+    {
+      "relative_path": "notebook/Backup_Nhung_Project_To_Member_Folder.ipynb",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "991b024c678d0135c0f84e88a16b28859519774a1c17161cae842473b51973be"
+    },
+    {
+      "relative_path": "checkpoints/lstm_no_attention_nhung_official/best.pt",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "c3c90bd2f2f03d947ab6fa6e9354a5d63719f198d5d796a2128f3fb12ccf036f"
+    },
+    {
+      "relative_path": "checkpoints/lstm_no_attention_nhung_official/last.pt",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "7c56d1620b8a18d0c93425dd2d781c8aa3cf9d9353ce34dd6516ee8791d6bb92"
+    },
+    {
+      "relative_path": "checkpoints/lstm_no_attention_nhung_official/smoke/last.pt",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "0af80c2f496ae337180b9da1c8ee72fe302ae3dfe6d7930841986dba4f5c0134"
+    },
+    {
+      "relative_path": "checkpoints/lstm_no_attention_nhung_official/smoke/best.pt",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "29a1d5b502ad819f98a0ee4b32fd668eaf47dd795bd9bf382b271e4f16aad9f3"
+    },
+    {
+      "relative_path": "results/validation/lstm_no_attention_nhung_official/translations_validation.csv",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "e68f8959d9b26ef226ce1905293b11dd12311e7eb00a5cae3ff822c8b708c256"
+    },
+    {
+      "relative_path": "results/validation/lstm_no_attention_nhung_official/metrics_validation.json",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "9c33597c4ca05ce82e0137f63d3b49bd63543b678251de95241f3412e49ab00e"
+    },
+    {
+      "relative_path": "results/validation/lstm_no_attention_nhung_official/summary_validation.md",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "48fc130312b0d7973c10bc2bae005c2a638bbb6adc5d7df6c05dfe14b831e639"
+    },
+    {
+      "relative_path": "data/features/feature_config.json",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "a35467e12d1c6dcc1df2eac88ba8b143254fca6872ee1cbe45704cde8ef16a60"
+    },
+    {
+      "relative_path": "data/features/vocab_en.json",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "84f224145eb55c3bcb63b9ce6170f14b97c05eb3a0d8a6cee08e7956dbf9fe45"
+    },
+    {
+      "relative_path": "data/features/vocab_de.json",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "27ff05406bb0e1cb965cdb7d95512eec782dabb7135da30fc9f0d959dc9be13e"
+    },
+    {
+      "relative_path": "data/features/train_encoded.jsonl",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "8a6c4297e506d5ba6c8af5830951fc4021bf1ba5fbc74ed6546c9f21cdc1fdfb"
+    },
+    {
+      "relative_path": "data/features/validation_encoded.jsonl",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "1099c02e940549e2843402c2d1b95ae5c10378819695789230f5e0aa4ac315ef"
+    },
+    {
+      "relative_path": "evaluate_validation.py",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "1905cc746fa8b793ddef8e33218fcf04b2e73dfe94a9ae50923c7f84c9661efd"
+    },
+    {
+      "relative_path": "README.txt",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "162b37cef4394ac655ac6581c4ffc2e0dcd3aa6e113d67e47a7bcaf2e78e8378"
+    },
+    {
+      "relative_path": "review_diff.txt",
+      "exists": true,
+      "hash_matches": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

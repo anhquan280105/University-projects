@@ -1,0 +1,22 @@
+{
+  "experiment": "lstm_no_attention_nhung_official",
+  "split": "validation",
+  "checkpoint": "/content/drive/MyDrive/NMT_IWSLT2017_Project/checkpoints/lstm_no_attention_nhung_official/best.pt",
+  "checkpoint_epoch": 13,
+  "best_epoch": 13,
+  "best_validation_loss_from_checkpoint": 3.6417216362781897,
+  "validation_samples_evaluated": 888,
+  "architecture": "Seq2Seq_LSTM_No_Attention",
+  "embedding_dim": 256,
+  "hidden_dim": 512,
+  "num_layers": 2,
+  "dropout": 0.3,
+  "trainable_parameters": 38110516,
+  "beam_size": 4,
+  "max_decode_length": 60,
+  "bleu_method": "SacreBLEU corpus BLEU",
+  "greedy_bleu": 13.1298,
+  "beam_bleu": 13.5074,
+  "evaluation_time_seconds": 79.0,
+  "note": "Validation only; test split is not loaded or evaluated."
+}

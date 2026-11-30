@@ -1,0 +1,13 @@
+{
+  "device": "cuda",
+  "device_name": "Tesla T4",
+  "epochs_completed": 3,
+  "total_training_seconds": 27.467867025000032,
+  "total_training_minutes": 0.4577977837500005,
+  "mean_epoch_seconds": 7.437841005666542,
+  "mean_epoch_minutes": 0.12396401676110903,
+  "min_epoch_seconds": 7.203350828999874,
+  "max_epoch_seconds": 7.835832098999845,
+  "estimated_minutes_for_10_epochs_at_same_configuration": 1.2396401676110902,
+  "note": "Thời gian epoch gồm train + validation; không gồm mount Drive, đọc dữ liệu, khởi tạo mô hình và greedy decoding."
+}

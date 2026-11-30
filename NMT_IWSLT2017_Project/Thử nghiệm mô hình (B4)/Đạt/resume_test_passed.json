@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "max_abs_loss_diff": 0.0,
+  "A_val_loss": [
+    9.1014,
+    8.0884,
+    7.3128
+  ],
+  "B_val_loss": [
+    9.1014,
+    8.0884,
+    7.3128
+  ],
+  "checkpoint_sizes_mb": {
+    "best.pt": 238,
+    "last.pt": 713
+  },
+  "gpu": "Tesla T4"
+}

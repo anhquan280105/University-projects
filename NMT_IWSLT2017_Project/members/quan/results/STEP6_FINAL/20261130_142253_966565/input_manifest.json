@@ -1,0 +1,70 @@
+[
+  {
+    "path": "data/raw/test.jsonl",
+    "sha256": "45a69654a759953031d17f3f3d76761fc782ea6111915e008340688ffd558429"
+  },
+  {
+    "path": "data/processed/test.jsonl",
+    "sha256": "7f44da6342710be9530f003470a2cd1982b628a5a75120a2c365282db75318ab"
+  },
+  {
+    "path": "data/features/vocab_en.json",
+    "sha256": "84f224145eb55c3bcb63b9ce6170f14b97c05eb3a0d8a6cee08e7956dbf9fe45"
+  },
+  {
+    "path": "data/features/vocab_de.json",
+    "sha256": "27ff05406bb0e1cb965cdb7d95512eec782dabb7135da30fc9f0d959dc9be13e"
+  },
+  {
+    "path": "members/nhung/original/B6/results/test/lstm_no_attention_nhung_official/translations_test.csv",
+    "sha256": "539c9dce39dfa2ea2a23dc1e395bd58fe6637f68deb83c7211af519c4952128d"
+  },
+  {
+    "path": "members/khai/original/B6/lstm_attention_khai_test_predictions.csv",
+    "sha256": "4f8af65fccc545d24a6f1a4b0e15fdb8fcad1c28f368023722dd0953afa62ba0"
+  },
+  {
+    "path": "members/dat/original/results/evaluation/transformer_main/transformer_main_test_predictions.csv",
+    "sha256": "ae30a2ba7ebef56c83ed7272289dfbadc9f13404fbfffe70843d42fd54302e34"
+  },
+  {
+    "path": "members/nhung/original/B5/results/lstm_no_attention_nhung_official/history.csv",
+    "sha256": "71f22946cecce419895db4116036647a4e747cc4427bf28d530c4d6716d54768"
+  },
+  {
+    "path": "members/khai/original/B5/results/lstm_attention_khai_official/history.csv",
+    "sha256": "63daea5ac858e1b4a5d122cfcfdb5c8bd0ea2a8089b199020d88442dc18d27d3"
+  },
+  {
+    "path": "members/dat/original/results/train_logs/transformer_main/history.csv",
+    "sha256": "5782104f57d0d00cac26615d2080588adbf3fb1cd54d478cb439568baa888f44"
+  },
+  {
+    "path": "members/nhung/original/B6/results/test/lstm_no_attention_nhung_official/metrics_test.json",
+    "sha256": "92b53e48c969396e81ca72e053fbe125a5ad1d2252e9606026d361e58a0204e6"
+  },
+  {
+    "path": "members/khai/original/B6/lstm_attention_khai_test_metrics.json",
+    "sha256": "cf3c9029d7ba6255cd37f652f0fbf4fed434052f9e9a062da9ac785d2d15e858"
+  },
+  {
+    "path": "members/dat/original/results/evaluation/transformer_main/transformer_main_metrics.json",
+    "sha256": "2eb1f5db62a782e63578d643d2dcdae0137b4a0f2bdccd44aed8520e0bbf03f5"
+  },
+  {
+    "path": "Thử nghiệm mô hình (B4)/Nhung/benchmark_summary.json",
+    "sha256": "33ff0b4ebae71409d8c7538335c6ebb45e28dcd8d0ee1d3d5c4d7febc920f85c"
+  },
+  {
+    "path": "Thử nghiệm mô hình (B4)/Đạt/results/transformer_pilot_summary.csv",
+    "sha256": "078884fa9603915a998aea41e59364c0b25ee09b8caaba8567f11e8596adbb67"
+  },
+  {
+    "path": "Thử nghiệm mô hình (B4)/Khải/Khai_Seq2Seq_Attention/benchmark_3000/metrics.csv",
+    "sha256": "68c90d984dcdfe478126cef980deaa7baf79893b6cd7071527b0280fb66440ff"
+  },
+  {
+    "path": "Thử nghiệm mô hình (B4)/Khải/Khai_Seq2Seq_Attention/benchmark_20000/metrics.csv",
+    "sha256": "dfc4f6ba327d397836c4d80a9958be076a9f01aff7f9d52e948cb4a9cfb11bf0"
+  }
+]

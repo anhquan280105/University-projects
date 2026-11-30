@@ -1,0 +1,19 @@
+{
+  "step": 4,
+  "model": "Transformer encoder-decoder (tự cài đặt, không dùng nn.Transformer)",
+  "device": "cuda",
+  "torch_version": "2.14.1+cu130",
+  "seed": 42,
+  "params": {
+    "transformer_small": 20922676,
+    "transformer": 62299444
+  },
+  "initial_loss_main_config": 10.8492,
+  "overfit_check": {
+    "num_pairs": 64,
+    "steps": 400,
+    "final_loss": 0.0001,
+    "exact_match": "64/64",
+    "passed": true
+  }
+}

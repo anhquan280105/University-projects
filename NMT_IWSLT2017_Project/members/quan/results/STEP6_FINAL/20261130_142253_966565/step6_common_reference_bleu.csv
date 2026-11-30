@@ -1,0 +1,4 @@
+model,bleu,chrf,bleu_signature,chrf_signature,original_reference_recomputed_bleu,alignment
+LSTM,8.678033629405753,27.676318535419647,nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0,nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0,14.819191856003089,TEXT_MATCH_ALL
+Bahdanau,14.983694128824517,39.281190774459475,nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0,nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0,21.673785068549524,TEXT_MATCH_ALL
+Transformer,19.64519665131986,47.293006108761595,nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0,nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0,19.64519665131986,TEXT_MATCH_ALL

@@ -1,0 +1,16 @@
+BÁO CÁO CHẠY THỬ — SEQ2SEQ LSTM KHÔNG ATTENTION
+GPU: Tesla T4 | PyTorch 2.14.1+cu130 | CUDA: 13.0 | AMP fp16: True | seed 42 | batch size 64
+Kiến trúc: Embedding 256, Hidden 512, 2 layers, dropout 0.3, không Attention (38.11M tham số).
+Optimizer: Adam, learning rate 0.001, Teacher Forcing 0.5.
+Loss: Cross-Entropy trung bình theo token (bỏ PAD), không label smoothing.
+TN2 — 20,000 train / 888 val / 2 epoch
+Train loss theo epoch: 6.385 / 5.862
+Val loss theo epoch: 5.977 / 5.596
+Thời gian từng epoch: 1m35s / 1m33s | tổng: 3m09s
+VRAM đỉnh: 3.70 GB
+Checkpoint best: epoch 2, 145.38 MB (chỉ trọng số)
+Ước tính huấn luyện đầy đủ (206.112 câu train, ngoại suy tuyến tính từ TN2):
+Thời gian trung bình khoảng 16m11s/epoch.
+10 epoch: khoảng 161m46s.
+20 epoch: khoảng 323m33s.
+Lưu ý: Ngoại suy tuyến tính chỉ để tham khảo, không phải thời gian đo thực tế.

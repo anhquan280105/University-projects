@@ -1,0 +1,38 @@
+{
+  "run_name": "lstm_attention_khai_official_rerun_20261114",
+  "model": {
+    "embedding_dim": 256,
+    "hidden_dim": 512,
+    "num_layers": 2,
+    "dropout": 0.3,
+    "attention": "Bahdanau",
+    "pad_id": 0
+  },
+  "training": {
+    "seed": 42,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "teacher_forcing_ratio": 0.5,
+    "gradient_clip_norm": 1.0,
+    "label_smoothing": 0.0,
+    "max_epochs": 20,
+    "early_stopping_patience": 5,
+    "use_amp": true,
+    "num_workers": 0,
+    "loss": "CrossEntropy; PAD excluded; token-average; label_smoothing=0.0"
+  },
+  "data": {
+    "train_records": 206112,
+    "validation_records": 888,
+    "vocab_en_size": 30004,
+    "vocab_de_size": 30004,
+    "sha256": {
+      "train_encoded.jsonl": "8a6c4297e506d5ba6c8af5830951fc4021bf1ba5fbc74ed6546c9f21cdc1fdfb",
+      "validation_encoded.jsonl": "1099c02e940549e2843402c2d1b95ae5c10378819695789230f5e0aa4ac315ef",
+      "vocab_en.json": "84f224145eb55c3bcb63b9ce6170f14b97c05eb3a0d8a6cee08e7956dbf9fe45",
+      "vocab_de.json": "27ff05406bb0e1cb965cdb7d95512eec782dabb7135da30fc9f0d959dc9be13e"
+    },
+    "test_used": false
+  }
+}

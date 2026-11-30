@@ -1,0 +1,216 @@
+{
+  "model_name": "Transformer Main",
+  "checkpoint": "best.pt",
+  "checkpoint_path": "checkpoints/transformer/transformer_main/best.pt",
+  "best_epoch": 17,
+  "checkpoint_val_loss": 2.261969970360162,
+  "state_keys": 260,
+  "num_params": 62299444,
+  "model_config": {
+    "d_model": 512,
+    "n_heads": 4,
+    "num_encoder_layers": 6,
+    "num_decoder_layers": 6,
+    "d_ff": 1024,
+    "dropout": 0.3,
+    "attn_dropout": 0.1,
+    "max_len": 256,
+    "norm_first": true,
+    "tie_output_embedding": true
+  },
+  "checkpoint_md5_before": "1f39d3d7932ed799935a462218578f9b",
+  "checkpoint_md5_after": "1f39d3d7932ed799935a462218578f9b",
+  "test_size": 8079,
+  "translated_sentences": 8079,
+  "bleu": 19.65,
+  "sacrebleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+  "bleu_precisions": [
+    50.4,
+    25.08,
+    14.17,
+    8.32
+  ],
+  "bleu_brevity_penalty": 1.0,
+  "bleu_length_ratio": 1.1259,
+  "bleu_sys_len": 168142,
+  "bleu_ref_len": 149336,
+  "chrf": 47.29,
+  "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+  "bleu_by_source_length": [
+    {
+      "group": "1-10",
+      "sentences": 2134,
+      "bleu": 24.0,
+      "unk_sentence_rate": 0.329
+    },
+    {
+      "group": "11-20",
+      "sentences": 3057,
+      "bleu": 20.82,
+      "unk_sentence_rate": 0.5116
+    },
+    {
+      "group": "21-30",
+      "sentences": 1586,
+      "bleu": 20.01,
+      "unk_sentence_rate": 0.6671
+    },
+    {
+      "group": ">30",
+      "sentences": 1302,
+      "bleu": 17.56,
+      "unk_sentence_rate": 0.8425
+    }
+  ],
+  "decoding_method": "greedy",
+  "max_len_a": 1.2,
+  "max_len_b": 10,
+  "batch_size": 128,
+  "inference_precision": "fp32",
+  "total_inference_time_seconds": 89.96,
+  "sentences_per_second": 89.8,
+  "empty_predictions": 1,
+  "reached_max_length": 6,
+  "repetition_sentences": 816,
+  "repetition_rate": 0.101,
+  "unk_token_count": 8660,
+  "sentences_with_unk": 4421,
+  "sentence_unk_rate": 0.5472,
+  "generated_token_count": 150720,
+  "unk_token_rate": 0.0575,
+  "unk_handling_bleu": "Giữ nguyên chuỗi '<unk>' trong prediction khi lưu và khi tính BLEU; không xóa, không thay thế, không loại bỏ câu nào. Tokenizer 13a của SacreBLEU tách '<unk>' thành '<', 'unk', '>' nên không khớp n-gram nào của tham chiếu (luôn bị tính là sai).",
+  "unk_analysis": {
+    "unk_token_count": 8660,
+    "sentences_with_unk": 4421,
+    "sentence_unk_rate": 0.5472,
+    "generated_token_count": 150720,
+    "unk_token_rate": 0.0575,
+    "reference_token_count": 149139,
+    "reference_oov_token_count": 6736,
+    "reference_oov_token_rate": 0.0452,
+    "reference_sentences_with_oov": 3880,
+    "rare_word_definition": "có trong vocab_de và xuất hiện ≤ 10 lần trong tập Train",
+    "unk_sentence_categories": {
+      "co_tu_OOV": 3210,
+      "chi_co_tu_hiem_trong_vocab": 581,
+      "khong_co_OOV_hay_tu_hiem": 630
+    },
+    "top_candidate_words": [
+      {
+        "word": "Eifersucht",
+        "status": "rare",
+        "vocab_id": 15770,
+        "train_freq": 10,
+        "count_in_unk_sentences": 27
+      },
+      {
+        "word": "Durchhaltevermögen",
+        "status": "rare",
+        "vocab_id": 18240,
+        "train_freq": 8,
+        "count_in_unk_sentences": 16
+      },
+      {
+        "word": "20er",
+        "status": "rare",
+        "vocab_id": 16732,
+        "train_freq": 9,
+        "count_in_unk_sentences": 13
+      },
+      {
+        "word": "Proust",
+        "status": "OOV",
+        "vocab_id": null,
+        "train_freq": 4,
+        "count_in_unk_sentences": 13
+      },
+      {
+        "word": "ER",
+        "status": "OOV",
+        "vocab_id": null,
+        "train_freq": 0,
+        "count_in_unk_sentences": 13
+      },
+      {
+        "word": "Widrigkeiten",
+        "status": "rare",
+        "vocab_id": 23459,
+        "train_freq": 6,
+        "count_in_unk_sentences": 11
+      },
+      {
+        "word": "Marmelade",
+        "status": "OOV",
+        "vocab_id": null,
+        "train_freq": 2,
+        "count_in_unk_sentences": 11
+      },
+      {
+        "word": "Oz",
+        "status": "rare",
+        "vocab_id": 17229,
+        "train_freq": 9,
+        "count_in_unk_sentences": 11
+      },
+      {
+        "word": "Mogadischu",
+        "status": "OOV",
+        "vocab_id": null,
+        "train_freq": 1,
+        "count_in_unk_sentences": 11
+      },
+      {
+        "word": "littleBits",
+        "status": "OOV",
+        "vocab_id": null,
+        "train_freq": 0,
+        "count_in_unk_sentences": 10
+      },
+      {
+        "word": "Nordkoreaner",
+        "status": "rare",
+        "vocab_id": 25922,
+        "train_freq": 5,
+        "count_in_unk_sentences": 10
+      },
+      {
+        "word": "Holmes",
+        "status": "OOV",
+        "vocab_id": null,
+        "train_freq": 2,
+        "count_in_unk_sentences": 10
+      },
+      {
+        "word": "Vertrauenswürdigkeit",
+        "status": "rare",
+        "vocab_id": 20900,
+        "train_freq": 7,
+        "count_in_unk_sentences": 10
+      },
+      {
+        "word": "Entropica",
+        "status": "OOV",
+        "vocab_id": null,
+        "train_freq": 0,
+        "count_in_unk_sentences": 10
+      },
+      {
+        "word": "Nathaniel",
+        "status": "rare",
+        "vocab_id": 20519,
+        "train_freq": 7,
+        "count_in_unk_sentences": 9
+      }
+    ]
+  },
+  "reference_source": "data/processed/test.jsonl",
+  "source_input": "data/features/test_encoded.jsonl",
+  "device": "Tesla T4",
+  "library_versions": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "sacrebleu": "2.6.0",
+    "sacremoses": "0.2.0"
+  },
+  "evaluated_at": "2026-11-12 18:00:28"
+}

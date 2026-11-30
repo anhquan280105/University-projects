@@ -1,0 +1,1 @@
+V2: source syntax / asset integrity / notebook reproduction checked. Windows GUI, real checkpoint inference, EXE not tested in authoring environment. Engine and benchmark artifacts unchanged from v1.

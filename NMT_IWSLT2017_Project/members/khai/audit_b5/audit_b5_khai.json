@@ -1,0 +1,199 @@
+{
+  "audit": "Bước 5 - Khải Seq2Seq LSTM + Bahdanau Attention",
+  "overall": "NOT PASS",
+  "selected_files": {
+    "config": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/khai/original/B5/configs/lstm_attention.yaml",
+    "history": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/khai/original/B5/results/lstm_attention_khai_official/history.csv",
+    "summary": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/khai/original/B5/results/lstm_attention_khai_official/summary.json",
+    "best": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/khai/original/B5/checkpoints/lstm_attention_khai_official_rerun_20261114/best.pt",
+    "last": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/khai/original/B5/checkpoints/lstm_attention_khai_official_rerun_20261114/last.pt"
+  },
+  "data_checks": {
+    "train_encoded.jsonl": {
+      "path": "/content/drive/MyDrive/NMT_IWSLT2017_Project/data/features/train_encoded.jsonl",
+      "exists": true,
+      "count": 206112,
+      "expected": 206112,
+      "pass": true
+    },
+    "validation_encoded.jsonl": {
+      "path": "/content/drive/MyDrive/NMT_IWSLT2017_Project/data/features/validation_encoded.jsonl",
+      "exists": true,
+      "count": 888,
+      "expected": 888,
+      "pass": true
+    }
+  },
+  "summary": null,
+  "best_checkpoint": {
+    "path": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/khai/original/B5/checkpoints/lstm_attention_khai_official_rerun_20261114/best.pt",
+    "size_bytes": 220191838,
+    "keys": [
+      "model_state",
+      "epoch",
+      "val_loss",
+      "num_parameters",
+      "model_config",
+      "training_config",
+      "data_sha256",
+      "created_at"
+    ]
+  },
+  "last_checkpoint": {
+    "path": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/khai/original/B5/checkpoints/lstm_attention_khai_official_rerun_20261114/last.pt",
+    "size_bytes": 660598793,
+    "keys": [
+      "model_state",
+      "optimizer_state",
+      "scaler_state",
+      "rng_state",
+      "epoch",
+      "status",
+      "best_val_loss",
+      "best_epoch",
+      "bad_epochs",
+      "history",
+      "sessions",
+      "config_signature",
+      "config_snapshot",
+      "environment"
+    ]
+  },
+  "source_checks": [
+    {
+      "file": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/khai/original/B5/src/__init__.py",
+      "attention": false,
+      "amp": false,
+      "gradient_clipping": false,
+      "nonfinite_guard": false,
+      "early_stopping": false,
+      "checkpoint_save": false
+    },
+    {
+      "file": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/khai/original/B5/src/data_loader.py",
+      "attention": false,
+      "amp": false,
+      "gradient_clipping": false,
+      "nonfinite_guard": false,
+      "early_stopping": false,
+      "checkpoint_save": false
+    },
+    {
+      "file": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/khai/original/B5/src/evaluate_transformer.py",
+      "attention": true,
+      "amp": true,
+      "gradient_clipping": false,
+      "nonfinite_guard": true,
+      "early_stopping": false,
+      "checkpoint_save": false
+    },
+    {
+      "file": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/khai/original/B5/src/models/__init__.py",
+      "attention": false,
+      "amp": false,
+      "gradient_clipping": false,
+      "nonfinite_guard": false,
+      "early_stopping": false,
+      "checkpoint_save": false
+    },
+    {
+      "file": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/khai/original/B5/src/models/seq2seq_attention.py",
+      "attention": true,
+      "amp": false,
+      "gradient_clipping": false,
+      "nonfinite_guard": true,
+      "early_stopping": false,
+      "checkpoint_save": false
+    },
+    {
+      "file": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/khai/original/B5/src/models/transformer.py",
+      "attention": true,
+      "amp": false,
+      "gradient_clipping": false,
+      "nonfinite_guard": true,
+      "early_stopping": false,
+      "checkpoint_save": false
+    },
+    {
+      "file": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/khai/original/B5/src/train_transformer.py",
+      "attention": false,
+      "amp": true,
+      "gradient_clipping": true,
+      "nonfinite_guard": true,
+      "early_stopping": true,
+      "checkpoint_save": true
+    }
+  ],
+  "checklist": [
+    {
+      "item": "Config YAML",
+      "status": "PASS",
+      "detail": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/khai/original/B5/configs/lstm_attention.yaml"
+    },
+    {
+      "item": "history.csv",
+      "status": "PASS",
+      "detail": "19"
+    },
+    {
+      "item": "summary.json",
+      "status": "FAIL",
+      "detail": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/khai/original/B5/results/lstm_attention_khai_official/summary.json"
+    },
+    {
+      "item": "best.pt",
+      "status": "PASS",
+      "detail": "{'path': '/content/drive/MyDrive/NMT_IWSLT2017_Project/members/khai/original/B5/checkpoints/lstm_attention_khai_official_rerun_20261114/best.pt', 'size_bytes': 220191838, 'keys': ['model_state', 'epoch', 'val_loss', 'num_parameters', 'model_config', 'training_config', 'data_sha256', 'created_at']}"
+    },
+    {
+      "item": "last.pt",
+      "status": "PASS",
+      "detail": "{'path': '/content/drive/MyDrive/NMT_IWSLT2017_Project/members/khai/original/B5/checkpoints/lstm_attention_khai_official_rerun_20261114/last.pt', 'size_bytes': 660598793, 'keys': ['model_state', 'optimizer_state', 'scaler_state', 'rng_state', 'epoch', 'status', 'best_val_loss', 'best_epoch', 'bad_epochs', 'history', 'sessions', 'config_signature', 'config_snapshot', 'environment']}"
+    },
+    {
+      "item": "train_encoded.jsonl",
+      "status": "PASS",
+      "detail": "{'path': '/content/drive/MyDrive/NMT_IWSLT2017_Project/data/features/train_encoded.jsonl', 'exists': True, 'count': 206112, 'expected': 206112, 'pass': True}"
+    },
+    {
+      "item": "validation_encoded.jsonl",
+      "status": "PASS",
+      "detail": "{'path': '/content/drive/MyDrive/NMT_IWSLT2017_Project/data/features/validation_encoded.jsonl', 'exists': True, 'count': 888, 'expected': 888, 'pass': True}"
+    },
+    {
+      "item": "Train/Validation loss hữu hạn",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "item": "Số epoch không vượt 20",
+      "status": "PASS",
+      "detail": "19"
+    },
+    {
+      "item": "Mã nguồn có Attention",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "item": "Mã nguồn có AMP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "item": "Gradient clipping",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "item": "Guard NaN/Inf",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "item": "Early stopping",
+      "status": "PASS",
+      "detail": ""
+    }
+  ]
+}

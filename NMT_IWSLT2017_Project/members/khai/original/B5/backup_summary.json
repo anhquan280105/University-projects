@@ -1,0 +1,11 @@
+{
+  "backup_created_at": "2026-11-15T15:58:01",
+  "source_project_dir": "/content/drive/MyDrive/NMT_IWSLT2017_Project",
+  "destination_dir": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/khai/original/B5",
+  "files_selected": 30,
+  "files_copied": 30,
+  "copy_errors": 0,
+  "hash_verified_files": 30,
+  "hash_mismatches": [],
+  "missing_core_checks": []
+}

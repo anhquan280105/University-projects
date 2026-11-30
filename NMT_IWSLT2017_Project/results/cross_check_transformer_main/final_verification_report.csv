@@ -1,0 +1,8 @@
+﻿check,status,detail
+Load config and vocab,PASS,"EN=30004, DE=30004"
+Special token IDs,PASS,"{'<pad>': 0, '<unk>': 1, '<bos>': 2, '<eos>': 3}"
+Checkpoint best loaded,PASS,epoch=17
+Strict state_dict load,PASS,missing=[]; unexpected=[]
+Trainable parameter count,PASS,model=62299444; summary=62299444
+Greedy decoding produced 3 outputs,PASS,rows=3
+Generated IDs within target vocab,PASS,"[True, True, True]"

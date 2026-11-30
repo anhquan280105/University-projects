@@ -1,0 +1,15 @@
+﻿item,status,detail
+Config YAML,PASS,/content/drive/MyDrive/NMT_IWSLT2017_Project/members/khai/original/B5/configs/lstm_attention.yaml
+history.csv,PASS,19
+summary.json,FAIL,/content/drive/MyDrive/NMT_IWSLT2017_Project/members/khai/original/B5/results/lstm_attention_khai_official/summary.json
+best.pt,PASS,"{'path': '/content/drive/MyDrive/NMT_IWSLT2017_Project/members/khai/original/B5/checkpoints/lstm_attention_khai_official_rerun_20261114/best.pt', 'size_bytes': 220191838, 'keys': ['model_state', 'epoch', 'val_loss', 'num_parameters', 'model_config', 'training_config', 'data_sha256', 'created_at']}"
+last.pt,PASS,"{'path': '/content/drive/MyDrive/NMT_IWSLT2017_Project/members/khai/original/B5/checkpoints/lstm_attention_khai_official_rerun_20261114/last.pt', 'size_bytes': 660598793, 'keys': ['model_state', 'optimizer_state', 'scaler_state', 'rng_state', 'epoch', 'status', 'best_val_loss', 'best_epoch', 'bad_epochs', 'history', 'sessions', 'config_signature', 'config_snapshot', 'environment']}"
+train_encoded.jsonl,PASS,"{'path': '/content/drive/MyDrive/NMT_IWSLT2017_Project/data/features/train_encoded.jsonl', 'exists': True, 'count': 206112, 'expected': 206112, 'pass': True}"
+validation_encoded.jsonl,PASS,"{'path': '/content/drive/MyDrive/NMT_IWSLT2017_Project/data/features/validation_encoded.jsonl', 'exists': True, 'count': 888, 'expected': 888, 'pass': True}"
+Train/Validation loss hữu hạn,PASS,
+Số epoch không vượt 20,PASS,19
+Mã nguồn có Attention,PASS,
+Mã nguồn có AMP,PASS,
+Gradient clipping,PASS,
+Guard NaN/Inf,PASS,
+Early stopping,PASS,

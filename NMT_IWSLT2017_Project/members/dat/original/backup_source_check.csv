@@ -1,0 +1,14 @@
+﻿path,status
+checkpoints/transformer/transformer_main,FOUND
+results/train_logs/transformer_main,FOUND
+results/evaluation/transformer_main,FOUND
+results/cross_check_transformer_main,FOUND
+Thử nghiệm mô hình (B4)/Đạt,FOUND
+configs/transformer.yaml,FOUND
+src/train_transformer.py,FOUND
+src/models/transformer.py,FOUND
+data/features/vocab_en.json,FOUND
+data/features/vocab_de.json,FOUND
+data/features/feature_config.json,FOUND
+notebook/Transformer_Main_Final_Verification.ipynb,FOUND
+notebook/Evaluate_Transformer_Main.ipynb,FOUND

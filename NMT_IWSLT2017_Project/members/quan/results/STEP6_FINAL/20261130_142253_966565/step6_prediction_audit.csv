@@ -1,0 +1,4 @@
+model,rows,raw_reference_matches,encoded_reference_matches,source_matches,unverified_rows,empty,unk_sentences,unk_tokens,alignment
+LSTM,8079,4199,8079,0,0,0,4023,10687,TEXT_MATCH_ALL
+Bahdanau,8079,4199,8079,6102,0,0,3964,8928,TEXT_MATCH_ALL
+Transformer,8079,8079,4199,8079,0,1,4421,8660,TEXT_MATCH_ALL

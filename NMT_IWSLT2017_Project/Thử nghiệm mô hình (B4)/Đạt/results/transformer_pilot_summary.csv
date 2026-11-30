@@ -1,0 +1,5 @@
+﻿Thí nghiệm,Cấu hình,Tham số (M),Train,Val,Epoch,Train loss cuối,Val loss cuối,Best val loss,Best epoch,TG/epoch TB (s),Tổng TG (s),VRAM đỉnh (GB),Checkpoint (MB),Ước tính 1 epoch full (phút),GPU
+TN1 pilot 3k,transformer_small,20.92,3000,500,3,6.1266,6.1013,6.1013,3,3.6,10.7,1.55,79.9,3.3,Tesla T4
+TN1 pilot 3k,transformer,62.3,3000,500,3,5.9272,5.9904,5.9904,3,8.6,25.9,3.53,237.7,8.3,Tesla T4
+TN2 bench 20k,transformer_small,20.92,20000,888,2,5.5479,5.2898,5.2898,2,21.6,43.2,1.54,79.9,3.4,Tesla T4
+TN2 bench 20k,transformer,62.3,20000,888,2,5.2379,4.9969,4.9969,2,50.6,101.2,3.5,237.7,8.5,Tesla T4

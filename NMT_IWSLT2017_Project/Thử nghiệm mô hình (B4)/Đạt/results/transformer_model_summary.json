@@ -1,0 +1,36 @@
+{
+  "transformer_small": {
+    "config": {
+      "d_model": 256,
+      "n_heads": 4,
+      "num_encoder_layers": 3,
+      "num_decoder_layers": 3,
+      "d_ff": 1024,
+      "dropout": 0.3,
+      "attn_dropout": 0.1,
+      "max_len": 256,
+      "norm_first": true,
+      "tie_output_embedding": true
+    },
+    "total_params": 20922676,
+    "embedding_params": 15362048,
+    "non_embedding_params": 5560628
+  },
+  "transformer": {
+    "config": {
+      "d_model": 512,
+      "n_heads": 4,
+      "num_encoder_layers": 6,
+      "num_decoder_layers": 6,
+      "d_ff": 1024,
+      "dropout": 0.3,
+      "attn_dropout": 0.1,
+      "max_len": 256,
+      "norm_first": true,
+      "tie_output_embedding": true
+    },
+    "total_params": 62299444,
+    "embedding_params": 30724096,
+    "non_embedding_params": 31575348
+  }
+}

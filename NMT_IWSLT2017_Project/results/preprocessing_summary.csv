@@ -1,0 +1,4 @@
+﻿split,input_file,output_file,total_input,invalid_json,invalid_structure,empty_pairs,too_long_pairs,duplicate_pairs_reported,saved_count,en_avg_words,de_avg_words,en_max_words,de_max_words,max_words_setting
+train,/content/drive/MyDrive/NMT_IWSLT2017_Project/data/raw/train.jsonl,/content/drive/MyDrive/NMT_IWSLT2017_Project/data/processed/train.jsonl,206112,0,0,0,0,1701,206112,17.314042850489056,16.03894484552088,92,85,
+validation,/content/drive/MyDrive/NMT_IWSLT2017_Project/data/raw/validation.jsonl,/content/drive/MyDrive/NMT_IWSLT2017_Project/data/processed/validation.jsonl,888,0,0,0,0,5,888,19.59572072072072,18.55855855855856,77,76,
+test,/content/drive/MyDrive/NMT_IWSLT2017_Project/data/raw/test.jsonl,/content/drive/MyDrive/NMT_IWSLT2017_Project/data/processed/test.jsonl,8079,0,0,0,0,72,8079,16.499690555761852,15.638074019061765,100,89,

@@ -1,0 +1,13 @@
+model,length_group,samples,alignment,bleu,chrf,bleu_signature,chrf_signature,unk_sentence_rate,empty
+LSTM,1-10,2134,TEXT_MATCH_ALL,16.09226242360009,35.776928989802585,nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0,nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0,0.28865979381443296,0
+LSTM,11-20,3057,TEXT_MATCH_ALL,10.779504919927781,30.553009108296408,nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0,nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0,0.46876022244030097,0
+LSTM,21-30,1586,TEXT_MATCH_ALL,8.52984346029362,27.919070290411614,nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0,nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0,0.6185372005044136,0
+LSTM,>30,1302,TEXT_MATCH_ALL,5.282926997383873,22.95018071032666,nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0,nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0,0.7626728110599078,0
+Bahdanau,1-10,2134,TEXT_MATCH_ALL,19.588242474385165,41.89871926129243,nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0,nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0,0.2727272727272727,0
+Bahdanau,11-20,3057,TEXT_MATCH_ALL,15.993379760583954,39.64641062785263,nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0,nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0,0.45829244357212956,0
+Bahdanau,21-30,1586,TEXT_MATCH_ALL,15.446872961031433,39.28119593543595,nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0,nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0,0.6116015132408575,0
+Bahdanau,>30,1302,TEXT_MATCH_ALL,12.824227514597933,38.35241695545299,nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0,nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0,0.7764976958525346,0
+Transformer,1-10,2134,TEXT_MATCH_ALL,24.002516449791393,47.913086449822885,nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0,nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0,0.3289597000937207,1
+Transformer,11-20,3057,TEXT_MATCH_ALL,20.81640201893445,46.989841707345555,nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0,nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0,0.5116126921818777,0
+Transformer,21-30,1586,TEXT_MATCH_ALL,20.010621538560983,47.6014044853068,nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0,nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0,0.6670870113493065,0
+Transformer,>30,1302,TEXT_MATCH_ALL,17.55581045039446,47.217776353813825,nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0,nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0,0.8425499231950845,0

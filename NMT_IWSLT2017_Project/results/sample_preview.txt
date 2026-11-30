@@ -1,0 +1,70 @@
+IWSLT 2017 — ENGLISH TO GERMAN
+Repository: IWSLT/iwslt2017
+Configuration: iwslt2017-en-de
+
+
+===== TRAIN =====
+
+Sample 1
+EN: Thank you so much, Chris.
+DE: Vielen Dank, Chris.
+
+Sample 2
+EN: And it's truly a great honor to have the opportunity to come to this stage twice; I'm extremely grateful.
+DE: Es ist mir wirklich eine Ehre, zweimal auf dieser Bühne stehen zu dürfen. Tausend Dank dafür.
+
+Sample 3
+EN: I have been blown away by this conference, and I want to thank all of you for the many nice comments about what I had to say the other night.
+DE: Ich bin wirklich begeistert von dieser Konferenz, und ich danke Ihnen allen für die vielen netten Kommentare zu meiner Rede vorgestern Abend.
+
+Sample 4
+EN: And I say that sincerely, partly because  I need that.
+DE: Das meine ich ernst, teilweise deshalb -- weil ich es wirklich brauchen kann!
+
+Sample 5
+EN: Put yourselves in my position.
+DE: Versetzen Sie sich mal in meine Lage!
+
+===== VALIDATION =====
+
+Sample 1
+EN: Last year I showed these two slides so that  demonstrate that the arctic ice cap,  which for most of the last three million years  has been the size of the lower 48 states,  has shrunk by 40 percent.
+DE: Letztes Jahr habe ich diese beiden Folien gezeigt, um zu veranschaulichen, dass die arktische Eiskappe, die für annähernd drei Millionen Jahre die Grösse der unteren 48 Staaten hatte, um 40 Prozent geschrumpft ist.
+
+Sample 2
+EN: But this understates the seriousness of this particular problem  because it doesn't show the thickness of the ice.
+DE: Aber dies drückt nicht stark genug die Ernsthaftigkeit dieses speziellen Problems aus, da es nicht die Dicke des Eises zeigt.
+
+Sample 3
+EN: The arctic ice cap is, in a sense,  the beating heart of the global climate system.
+DE: In gewissem Sinne ist die arktische Eiskappe das schlagende Herz unseres globalen Klimasystems.
+
+Sample 4
+EN: It expands in winter and contracts in summer.
+DE: Sie wächst im Winter und schrumpft im Sommer.
+
+Sample 5
+EN: The next slide I show you will be  a rapid fast-forward of what's happened over the last 25 years.
+DE: Die nächste Folie, die ich Ihnen zeige, ist eine Zeitrafferaufnahme was in den letzten 25 Jahren passiert ist.
+
+===== TEST =====
+
+Sample 1
+EN: Several years ago here at TED, Peter Skillman  introduced a design challenge  called the marshmallow challenge.
+DE: Vor einigen Jahren, hier bei TED, stellte Peter Skillman einen Design-Wettbewerb namens "Die Marshmallow-Herausforderung" vor.
+
+Sample 2
+EN: And the idea's pretty simple:  Teams of four have to build the tallest free-standing structure  out of 20 sticks of spaghetti,  one yard of tape, one yard of string  and a marshmallow.
+DE: Die Idee ist ziemlich einfach. Vierer-teams müssen die größtmögliche freistehende Struktur mit 20 Spaghetti, ca. 1m Klebeband, ca. 1m Faden und einem Marshmallow bauen.
+
+Sample 3
+EN: The marshmallow has to be on top.
+DE: Der Marshmallow muss oben drauf sein.
+
+Sample 4
+EN: And, though it seems really simple, it's actually pretty hard  because it forces people  to collaborate very quickly.
+DE: Und, obwohl es wirklich einfach scheint, ist es tatsächlich richtig schwer, weil es Leute drängt sehr schnell zusammenzuarbeiten.
+
+Sample 5
+EN: And so, I thought this was an interesting idea,  and I incorporated it into a design workshop.
+DE: Und so dachte ich, dass dies eine interessante Idee ist und ich habe es in einen Design-Workshop verwandelt.

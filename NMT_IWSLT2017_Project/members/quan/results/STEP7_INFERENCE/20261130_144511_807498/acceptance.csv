@@ -1,0 +1,4 @@
+﻿model,load_pass,smoke_complete,benchmark_complete,status
+LSTM,False,False,False,FAIL
+Bahdanau,True,True,True,PASS
+Transformer,True,True,True,PASS

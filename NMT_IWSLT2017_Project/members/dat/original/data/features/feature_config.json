@@ -1,0 +1,19 @@
+{
+  "dataset": "IWSLT/iwslt2017",
+  "configuration": "iwslt2017-en-de",
+  "source_language": "en",
+  "target_language": "de",
+  "tokenizer": "MosesTokenizer via sacremoses",
+  "lowercase": false,
+  "max_vocab_size_per_language_excluding_special_tokens": 30000,
+  "min_frequency": 2,
+  "special_tokens": {
+    "<pad>": 0,
+    "<unk>": 1,
+    "<bos>": 2,
+    "<eos>": 3
+  },
+  "vocab_size_en": 30004,
+  "vocab_size_de": 30004,
+  "vocab_built_from": "train only"
+}

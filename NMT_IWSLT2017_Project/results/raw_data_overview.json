@@ -1,0 +1,20 @@
+{
+  "train": {
+    "total_lines": 206112,
+    "valid_json_records": 206112,
+    "invalid_json": 0,
+    "file_size_mb": 46.59
+  },
+  "validation": {
+    "total_lines": 888,
+    "valid_json_records": 888,
+    "invalid_json": 0,
+    "file_size_mb": 0.23
+  },
+  "test": {
+    "total_lines": 8079,
+    "valid_json_records": 8079,
+    "invalid_json": 0,
+    "file_size_mb": 1.77
+  }
+}

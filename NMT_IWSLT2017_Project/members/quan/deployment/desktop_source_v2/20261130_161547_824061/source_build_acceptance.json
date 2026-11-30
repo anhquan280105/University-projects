@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "version": "2.0",
+  "timestamp": "20261130_161547_824061",
+  "expected_files": 35,
+  "generated_files": 35,
+  "matching_sha256": 35,
+  "python_files_compiled": 5,
+  "notebook_json_validated": 1,
+  "zip_integrity": "PASS",
+  "zip_size_bytes": 340535,
+  "zip_sha256": "d91b3c5fa26c08e4662c9465e22c7e694394e046442cbed2887876116cb6efbd",
+  "zip_path": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/quan/deployment/desktop_source_v2/20261130_161547_824061/NMT_Studio_Source_v2.zip",
+  "scope": "Reproduction of v2 source files; not Windows runtime or checkpoint inference verification",
+  "windows_gui_tested": false,
+  "exe_built": false
+}

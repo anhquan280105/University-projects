@@ -1,0 +1,34 @@
+{
+  "experiment": "lstm_no_attention_nhung_official",
+  "architecture": "Seq2Seq_LSTM_No_Attention",
+  "status": "completed",
+  "epochs_completed": 1,
+  "max_epochs": 1,
+  "best_epoch": 1,
+  "best_val_loss": 10.228904795158288,
+  "best_val_ppl": 27692.164860946148,
+  "bad_epochs": 0,
+  "early_stopping_patience": 5,
+  "num_parameters": 38110516,
+  "total_training_time_s": 1.92,
+  "device": "cuda",
+  "use_amp": true,
+  "best_checkpoint": "/content/drive/MyDrive/NMT_IWSLT2017_Project/checkpoints/lstm_no_attention_nhung_official/smoke/best.pt",
+  "last_checkpoint": "/content/drive/MyDrive/NMT_IWSLT2017_Project/checkpoints/lstm_no_attention_nhung_official/smoke/last.pt",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 10.2957,
+      "val_loss": 10.2289,
+      "val_ppl": 27692.16,
+      "train_tokens": 2300,
+      "val_tokens": 1074,
+      "train_time_s": 1.86,
+      "val_time_s": 0.05,
+      "epoch_time_s": 1.92,
+      "is_best": true,
+      "bad_epochs": 0,
+      "finished_at": "2026-11-12 09:49:44"
+    }
+  ]
+}

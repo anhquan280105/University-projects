@@ -1,0 +1,11 @@
+{
+  "device": "cpu",
+  "gpu": null,
+  "torch": "2.14.1+cpu",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "sacremoses": "0.1.1",
+  "precision": "FP32",
+  "max_steps": 60,
+  "repeats": 3,
+  "threads": 1
+}

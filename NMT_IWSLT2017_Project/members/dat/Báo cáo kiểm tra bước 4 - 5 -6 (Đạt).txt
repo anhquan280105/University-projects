@@ -1,0 +1,187 @@
+BÁO CÁO TÓM TẮT BƯỚC 4 – 5 – 6
+THÀNH VIÊN: ĐẠT
+MÔ HÌNH: TRANSFORMER MAIN
+DỰ ÁN: DỊCH MÁY IWSLT2017 EN–DE
+
+======================================================================
+BƯỚC 4. XÂY DỰNG VÀ KIỂM TRA MÔ HÌNH
+======================================================================
+
+1. Mục tiêu
+- Xây dựng mô hình Transformer Main cho bài toán dịch máy Anh–Đức.
+- Hoàn thiện cấu hình, mã nguồn mô hình và kiểm tra khả năng chạy trước khi
+  huấn luyện chính thức.
+- Transformer Small chỉ là phương án dự phòng; mô hình được chọn chính thức
+  là Transformer Main.
+
+2. Cấu hình kiến trúc Transformer Main đã chốt
+- d_model: 512.
+- Số attention heads: 4.
+- Encoder: 6 layers.
+- Decoder: 6 layers.
+- d_ff: 1024.
+- Dropout: 0.3.
+- Attention dropout: 0.1.
+- max_len: 256.
+- Pre-Layer Normalization (norm_first).
+- Tied output embedding.
+- Số tham số của mô hình: 62,299,444.
+
+3. Cấu hình tối ưu hóa đã chốt
+- Optimizer: Adam.
+- Learning rate cơ sở: 0.0005.
+- Betas: (0.9, 0.98).
+- Epsilon: 1e-9.
+- Weight decay: 0.0001.
+- Warmup: 4,000 bước.
+- Gradient clipping: 1.0.
+- AMP được sử dụng khi huấn luyện nếu ổn định.
+
+4. Thử nghiệm kỹ thuật nội bộ (Benchmark)
+- Benchmark là hoạt động thử nghiệm nội bộ phục vụ kiểm tra cấu hình, KHÔNG
+  phải một bước riêng trong lộ trình chính.
+- Benchmark TN2 sử dụng 20.000 mẫu Train và 888 mẫu Validation trong 2 epoch.
+- Train loss: khoảng 5.238.
+- Validation loss: khoảng 4.997.
+- Thời gian: khoảng 50–51 giây/epoch.
+- VRAM đỉnh: khoảng 3.50 GB.
+- Benchmark cho thấy cấu hình có thể chạy trên GPU T4; kết quả này không
+  thay thế kết quả huấn luyện chính thức trên toàn bộ Train.
+
+======================================================================
+BƯỚC 5. HUẤN LUYỆN MÔ HÌNH TRANSFORMER MAIN
+======================================================================
+
+1. Dữ liệu và cấu hình huấn luyện
+- Train: 206,112 cặp câu.
+- Validation: 888 cặp câu.
+- Sử dụng toàn bộ dữ liệu Train và Validation theo pipeline đã thống nhất.
+- Số epoch tối đa: 20.
+- Batch theo tổng số token: max_tokens_per_batch = 4096.
+- Loss: CrossEntropy, bỏ qua PAD; label_smoothing = 0.0.
+- Gradient clipping: 1.0.
+- AMP FP16 được bật.
+- Seed: 42.
+- Thiết bị: NVIDIA Tesla T4.
+- Chọn checkpoint theo Validation loss thấp nhất.
+- Early Stopping với patience = 5.
+- Test không được dùng để huấn luyện hoặc lựa chọn mô hình.
+
+2. Kết quả huấn luyện đã xác nhận
+- Trạng thái: hoàn thành 20/20 epoch.
+- Best epoch: 17.
+- Best validation loss: 2.26197.
+- Train loss ở epoch cuối: 2.44623.
+- Validation loss ở epoch cuối: 2.26382.
+- Số tham số: 62,299,444.
+- Tổng thời gian huấn luyện: 4,439.69 giây, tương đương khoảng 74 phút.
+- Thời gian trung bình: khoảng 221.98 giây/epoch.
+- VRAM đỉnh: khoảng 3.52 GB.
+- Số bước có giá trị không hữu hạn (non-finite steps): 0.
+
+3. Nhận xét
+- Validation loss giảm rõ rệt trong quá trình huấn luyện và đạt thấp nhất
+  tại epoch 17.
+- Sau epoch 17, Validation loss dao động/tăng nhẹ; Early Stopping và lựa
+  chọn best checkpoint giúp giữ lại mô hình tốt nhất.
+- Không có dấu hiệu lỗi số học qua thống kê non-finite steps.
+
+4. Tệp kết quả huấn luyện
+- Cấu hình: configs/transformer.yaml
+- Checkpoint tốt nhất:
+  checkpoints/transformer/transformer_main/best.pt
+- Checkpoint cuối:
+  checkpoints/transformer/transformer_main/last.pt
+- Lịch sử huấn luyện:
+  results/train_logs/transformer_main/history.csv
+- Tổng kết huấn luyện:
+  results/train_logs/transformer_main/summary.json
+
+======================================================================
+BƯỚC 6. ĐÁNH GIÁ MÔ HÌNH TRÊN TẬP TEST
+======================================================================
+
+1. Mục tiêu và nguyên tắc
+- Đánh giá khả năng dịch của Transformer Main trên tập Test độc lập.
+- Sử dụng checkpoint best.pt tại epoch 17.
+- Dịch toàn bộ 8,079 câu Test bằng greedy decoding.
+- Không huấn luyện lại, không thay đổi trọng số và không dùng Test để tinh
+  chỉnh siêu tham số.
+- Suy luận FP32 (USE_AMP = False) để đảm bảo kết quả ổn định và tái lập.
+- Batch size: 128.
+- Độ dài sinh tối đa mỗi câu được tính theo:
+  max_len_a * độ dài nguồn (tính cả EOS) + max_len_b, lấy từ config decoding.
+- Thời gian suy luận được đo có đồng bộ GPU.
+
+2. Kết quả đánh giá đã ghi nhận
+- Số câu Test: 8,079.
+- BLEU corpus: 19.65.
+- chrF: 47.29.
+- Thiết bị: NVIDIA Tesla T4.
+- Thời gian dịch toàn bộ: khoảng 90.0 giây.
+- Tốc độ: khoảng 89.8 câu/giây.
+- Phương pháp giải mã: greedy decoding.
+- Suy luận: FP32, USE_AMP = False.
+
+3. Các tệp sản phẩm Step 6
+Notebook:
+- notebook/Evaluate_Transformer_Main.ipynb
+
+Thư mục kết quả:
+- results/evaluation/transformer_main/
+
+Các tệp:
+- transformer_main_test_predictions.csv
+- transformer_main_metrics.json
+- transformer_main_evaluation_report.md
+
+CSV lưu kết quả theo từng câu, gồm thông tin ID, câu nguồn tiếng Anh,
+bản dịch tham chiếu tiếng Đức, dự đoán tiếng Đức và các trường phân tích
+liên quan như độ dài dự đoán, số UNK và cờ đạt giới hạn độ dài (nếu có).
+
+4. LƯU Ý QUAN TRỌNG: MỘT CÂU DỰ ĐOÁN RỖNG
+- Khi kiểm tra CSV dự đoán, phát hiện đúng 1 câu có prediction rỗng trên
+  tổng số 8,079 câu Test.
+- ID: 617.
+- Source: "Sort of."
+- Reference: "Ungefähr."
+- Prediction: rỗng/NaN trong CSV.
+- pred_len = 0.
+- n_unk = 0.
+- reached_max_len = False.
+- Số câu có nội dung: 8,078.
+- Tỷ lệ dự đoán rỗng: khoảng 0.0124%.
+- Giá trị empty_predictions trong metrics JSON là 1; số câu trong JSON
+  (test_size và translated_sentences) đều là 8,079. Số liệu CSV và JSON
+  khớp nhau về số dự đoán rỗng.
+
+5. Yêu cầu Đạt lưu ý khi hoàn thiện báo cáo
+- Cần ghi nhận rõ có 1/8,079 câu dự đoán rỗng, không được bỏ qua vấn đề này.
+- Không tự tạo bản dịch thay thế cho câu ID 617.
+- Không xóa dòng này khỏi CSV.
+- Không tự sửa metrics JSON hoặc báo cáo gốc để che đi trường hợp đó.
+- Chưa xác định được nguyên nhân gốc của prediction rỗng. Các ảnh/log đã
+  kiểm tra mới xác nhận hiện tượng và sự nhất quán giữa CSV với metrics JSON;
+  chưa đủ căn cứ kết luận lỗi nằm ở decoder, hậu xử lý hay bước lưu CSV.
+- Không khẳng định nguyên nhân khi chưa có bằng chứng.
+- Nếu Đạt tiếp tục điều tra, cần kiểm tra raw token IDs trước hậu xử lý,
+  nhưng việc truy vết riêng đã được tạm dừng theo quyết định của nhóm.
+- Kết quả Step 6 hiện tại vẫn được giữ nguyên; không chạy lại Evaluate,
+  không ghi đè CSV, metrics hoặc report.
+
+======================================================================
+TỔNG KẾT TRẠNG THÁI CỦA ĐẠT
+======================================================================
+
+- Bước 4: Đã xây dựng và kiểm tra cấu hình Transformer Main; Benchmark
+  nội bộ đã được thực hiện.
+- Bước 5: Đã huấn luyện chính thức trên 206,112 mẫu Train; best epoch 17,
+  best validation loss 2.26197; đã lưu checkpoint và log.
+- Bước 6: Đã đánh giá toàn bộ 8,079 câu Test; BLEU 19.65, chrF 47.29;
+  đã lưu predictions, metrics và evaluation report.
+- Điểm cần Đạt lưu ý: CSV có 1 dự đoán rỗng tại ID 617 ("Sort of." →
+  "Ungefähr."). Cần nêu trung thực trong báo cáo và không tự ý sửa kết quả.
+
+Ghi chú: Báo cáo này tóm tắt các thông số và kết quả đã được nhóm chốt/
+xác nhận trong quá trình làm việc. Benchmark là thử nghiệm nội bộ, không
+được nhầm với một bước chính thức của roadmap.

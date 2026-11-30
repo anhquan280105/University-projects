@@ -1,0 +1,9 @@
+KẾT QUẢ HUẤN LUYỆN — TRANSFORMER MAIN
+Trạng thái: completed | 20/20 epoch
+Tham số: 62,299,444 | max_tokens/batch: 4096 (1156 batch/epoch)
+Best val loss: 2.2620 (epoch 17) -> checkpoints/transformer/transformer_main/best.pt
+Train/val loss cuối: 2.4462 / 2.2638
+Tổng thời gian huấn luyện: 1h14m00s | TB/epoch: 3m42s
+VRAM đỉnh: 3.52 GB
+Số phiên Colab: 1 (GPU: Tesla T4; PyTorch 2.14.1+cu130)
+Batch bị bỏ qua do NaN/Inf: 0

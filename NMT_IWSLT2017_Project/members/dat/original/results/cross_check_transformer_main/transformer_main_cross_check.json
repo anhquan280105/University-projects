@@ -1,0 +1,224 @@
+{
+  "project_root": "/content/drive/MyDrive/NMT_IWSLT2017_Project",
+  "checkpoint_file": "/content/drive/MyDrive/NMT_IWSLT2017_Project/checkpoints/transformer/transformer_main/best.pt",
+  "training_log_file": "/content/drive/MyDrive/NMT_IWSLT2017_Project/results/train_logs/transformer_main/history.csv",
+  "training_config_file": "/content/drive/MyDrive/NMT_IWSLT2017_Project/results/train_logs/transformer_main/summary.json",
+  "model_source_file": null,
+  "checkpoint_metadata": {
+    "epoch": 17,
+    "config": {
+      "experiment": {
+        "name": "transformer_main",
+        "seed": 42
+      },
+      "data": {
+        "feature_dir": "data/features",
+        "vocab_en": "data/features/vocab_en.json",
+        "vocab_de": "data/features/vocab_de.json",
+        "max_len": 256,
+        "batch_size": null,
+        "max_tokens_per_batch": 4096
+      },
+      "model": {
+        "d_model": 512,
+        "n_heads": 4,
+        "num_encoder_layers": 6,
+        "num_decoder_layers": 6,
+        "d_ff": 1024,
+        "dropout": 0.3,
+        "attn_dropout": 0.1,
+        "max_len": 256,
+        "norm_first": true,
+        "tie_output_embedding": true
+      },
+      "training": {
+        "optimizer": "adam",
+        "lr": 0.0005,
+        "betas": [
+          0.9,
+          0.98
+        ],
+        "eps": 1e-09,
+        "weight_decay": 0.0001,
+        "warmup_steps": 4000,
+        "label_smoothing": 0.0,
+        "clip_grad_norm": 1.0,
+        "max_epochs": 20,
+        "early_stopping_patience": 5,
+        "use_amp": true
+      },
+      "decoding": {
+        "strategy": "greedy",
+        "max_len_a": 1.2,
+        "max_len_b": 10
+      }
+    }
+  },
+  "results": [
+    {
+      "item": "Config/d_model",
+      "status": "PASS",
+      "detail": "expected=512; actual=512"
+    },
+    {
+      "item": "Config/attention_heads",
+      "status": "WARNING",
+      "detail": "expected=4; actual=None"
+    },
+    {
+      "item": "Config/encoder_layers",
+      "status": "PASS",
+      "detail": "expected=6; actual=6"
+    },
+    {
+      "item": "Config/decoder_layers",
+      "status": "PASS",
+      "detail": "expected=6; actual=6"
+    },
+    {
+      "item": "Config/d_ff",
+      "status": "PASS",
+      "detail": "expected=1024; actual=1024"
+    },
+    {
+      "item": "Config/dropout",
+      "status": "PASS",
+      "detail": "expected=0.3; actual=0.3"
+    },
+    {
+      "item": "Config/attention_dropout",
+      "status": "PASS",
+      "detail": "expected=0.1; actual=0.1"
+    },
+    {
+      "item": "Config/norm_first",
+      "status": "PASS",
+      "detail": "expected=True; actual=True"
+    },
+    {
+      "item": "Config/tie_output_embedding",
+      "status": "PASS",
+      "detail": "expected=True; actual=True"
+    },
+    {
+      "item": "Config/learning_rate",
+      "status": "PASS",
+      "detail": "expected=0.0005; actual=0.0005"
+    },
+    {
+      "item": "Config/weight_decay",
+      "status": "PASS",
+      "detail": "expected=0.0001; actual=0.0001"
+    },
+    {
+      "item": "Config/warmup_steps",
+      "status": "PASS",
+      "detail": "expected=4000; actual=4000"
+    },
+    {
+      "item": "Config/max_tokens_per_batch",
+      "status": "PASS",
+      "detail": "expected=4096; actual=4096"
+    },
+    {
+      "item": "Config/label_smoothing",
+      "status": "PASS",
+      "detail": "expected=0.0; actual=0.0"
+    },
+    {
+      "item": "Config/max_epochs",
+      "status": "PASS",
+      "detail": "expected=20; actual=20"
+    },
+    {
+      "item": "Config/early_stopping_patience",
+      "status": "PASS",
+      "detail": "expected=5; actual=5"
+    },
+    {
+      "item": "Config/clip_grad_norm",
+      "status": "PASS",
+      "detail": "expected=1.0; actual=1.0"
+    },
+    {
+      "item": "Data/train_encoded.jsonl",
+      "status": "PASS",
+      "detail": "expected=206112; actual=206112"
+    },
+    {
+      "item": "Data/validation_encoded.jsonl",
+      "status": "PASS",
+      "detail": "expected=888; actual=888"
+    },
+    {
+      "item": "Data/test_encoded.jsonl",
+      "status": "PASS",
+      "detail": "expected=8079; actual=8079"
+    },
+    {
+      "item": "Training log",
+      "status": "PASS",
+      "detail": "/content/drive/MyDrive/NMT_IWSLT2017_Project/results/train_logs/transformer_main/history.csv"
+    },
+    {
+      "item": "Checkpoint state_dict",
+      "status": "PASS",
+      "detail": "/content/drive/MyDrive/NMT_IWSLT2017_Project/checkpoints/transformer/transformer_main/best.pt"
+    },
+    {
+      "item": "Source/TokenBucketSampler",
+      "status": "WARNING",
+      "detail": "Static code scan only"
+    },
+    {
+      "item": "Source/set_epoch()",
+      "status": "WARNING",
+      "detail": "Static code scan only"
+    },
+    {
+      "item": "Source/Warmup/LR scheduler",
+      "status": "WARNING",
+      "detail": "Static code scan only"
+    },
+    {
+      "item": "Source/Causal mask",
+      "status": "WARNING",
+      "detail": "Static code scan only"
+    },
+    {
+      "item": "Source/Padding mask",
+      "status": "WARNING",
+      "detail": "Static code scan only"
+    },
+    {
+      "item": "Source/AMP/autocast",
+      "status": "WARNING",
+      "detail": "Static code scan only"
+    },
+    {
+      "item": "Source/Gradient clipping",
+      "status": "WARNING",
+      "detail": "Static code scan only"
+    },
+    {
+      "item": "Source/Loss ignore PAD",
+      "status": "WARNING",
+      "detail": "Static code scan only"
+    },
+    {
+      "item": "Source/Early stopping",
+      "status": "WARNING",
+      "detail": "Static code scan only"
+    },
+    {
+      "item": "Source/Checkpoint save",
+      "status": "WARNING",
+      "detail": "Static code scan only"
+    }
+  ],
+  "limitations": [
+    "Checkpoint alone cannot prove seed, AMP, scheduler behavior, exact training sample count, or absence of pretrained initialization.",
+    "Static source scan does not prove the code path executed.",
+    "Inference smoke test must be completed after adapting the actual model constructor and translation API."
+  ]
+}

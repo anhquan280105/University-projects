@@ -1,0 +1,34 @@
+# Cấu hình chính thức — Nhung: Seq2Seq LSTM không Attention (Baseline)
+# Theo "Thống nhất cấu hình huấn luyện chính thức cho 3 mô hình NMT"
+
+experiment:
+  name: lstm_no_attention_nhung_official
+  seed: 42
+
+data:
+  feature_dir: data/features
+  train_file: train_encoded.jsonl
+  validation_file: validation_encoded.jsonl
+  vocab_en: vocab_en.json
+  vocab_de: vocab_de.json
+  expected_train_size: 206112
+  expected_validation_size: 888
+  batch_size: 64
+
+model:
+  architecture: Seq2Seq_LSTM_No_Attention
+  embedding_dim: 256
+  hidden_dim: 512
+  num_layers: 2
+  dropout: 0.3
+
+training:
+  optimizer: Adam
+  learning_rate: 0.001
+  teacher_forcing_ratio: 0.5
+  gradient_clip_norm: 1.0
+  label_smoothing: 0.0
+  max_epochs: 20
+  early_stopping_patience: 5
+  use_amp: true
+  num_workers: 0

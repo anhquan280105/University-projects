@@ -1,0 +1,16 @@
+{
+  "architecture": "Vanilla Seq2Seq LSTM without Attention",
+  "seed": 42,
+  "train_limit": 3000,
+  "valid_limit": 500,
+  "batch_size": 64,
+  "embedding_dim": 256,
+  "hidden_dim": 512,
+  "num_layers": 1,
+  "dropout": 0.2,
+  "learning_rate": 0.001,
+  "epochs": 3,
+  "gradient_clip": 1.0,
+  "device": "cpu",
+  "pretrained_weights": false
+}

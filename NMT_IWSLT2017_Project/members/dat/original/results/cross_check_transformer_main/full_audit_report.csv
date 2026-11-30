@@ -1,0 +1,38 @@
+﻿item,status,detail
+config/d_model,PASS,expected=512; actual=512
+config/n_heads,PASS,expected=4; actual=4
+config/num_encoder_layers,PASS,expected=6; actual=6
+config/num_decoder_layers,PASS,expected=6; actual=6
+config/d_ff,PASS,expected=1024; actual=1024
+config/dropout,PASS,expected=0.3; actual=0.3
+config/attn_dropout,PASS,expected=0.1; actual=0.1
+config/max_len,PASS,expected=256; actual=256
+config/norm_first,PASS,expected=True; actual=True
+config/tie_output_embedding,PASS,expected=True; actual=True
+config/lr,PASS,expected=0.0005; actual=0.0005
+config/weight_decay,PASS,expected=0.0001; actual=0.0001
+config/warmup_steps,PASS,expected=4000; actual=4000
+config/label_smoothing,PASS,expected=0.0; actual=0.0
+config/clip_grad_norm,PASS,expected=1.0; actual=1.0
+config/max_epochs,PASS,expected=20; actual=20
+config/early_stopping_patience,PASS,expected=5; actual=5
+config/use_amp,PASS,expected=True; actual=True
+config/max_tokens_per_batch,PASS,expected=4096; actual=4096
+data/train_encoded.jsonl,PASS,expected=206112; actual=206112
+data/validation_encoded.jsonl,PASS,expected=888; actual=888
+data/test_encoded.jsonl,PASS,expected=8079; actual=8079
+source/TokenBucketSampler,PASS,src/data_loader.py
+source/sampler set_epoch,PASS,src/data_loader.py
+source/warmup/scheduler,PASS,src/train_transformer.py
+source/causal mask,PASS,src/models/transformer.py
+source/padding mask,PASS,src/models/transformer.py
+source/AMP/autocast,PASS,src/train_transformer.py
+source/gradient clipping,PASS,src/train_transformer.py
+source/PAD ignored in loss,PASS,src/data_loader.py; src/train_transformer.py; src/models/transformer.py
+source/early stopping,PASS,src/train_transformer.py
+source/checkpoint best/last,PASS,src/train_transformer.py
+source/greedy decoding,PASS,src/models/transformer.py
+history.csv,PASS,20
+summary.json,PASS,completed
+best checkpoint,PASS,state dict loaded
+strict model load,WARNING,not completed

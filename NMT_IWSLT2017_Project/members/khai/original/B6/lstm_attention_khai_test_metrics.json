@@ -1,0 +1,96 @@
+{
+  "project": "NMT IWSLT2017 EN-DE",
+  "member": "Khai",
+  "model": "Seq2Seq LSTM + Bahdanau Attention",
+  "evaluation_timestamp": "2026-11-16T16:55:01",
+  "checkpoint": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/khai/original/B5/checkpoints/lstm_attention_khai_official_rerun_20261114/best.pt",
+  "checkpoint_epoch": 14,
+  "checkpoint_validation_loss": 2.856751651905541,
+  "num_parameters": 55045940,
+  "model_config": {
+    "embedding_dim": 256,
+    "hidden_dim": 512,
+    "num_layers": 2,
+    "dropout": 0.3,
+    "attention": "Bahdanau",
+    "pad_id": 0
+  },
+  "training_config_from_checkpoint": {
+    "seed": 42,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "teacher_forcing_ratio": 0.5,
+    "gradient_clip_norm": 1.0,
+    "label_smoothing": 0.0,
+    "max_epochs": 20,
+    "early_stopping_patience": 5,
+    "use_amp": true,
+    "num_workers": 0,
+    "loss": "CrossEntropy; PAD excluded; token-average; label_smoothing=0.0"
+  },
+  "test": {
+    "records": 8079,
+    "expected_records": 8079,
+    "order_preserved": true,
+    "shuffle": false,
+    "test_sha256": "3243d6081588ef740d7c98750bf3c685181bdab3bd7eb1f14e0b4f81f13b02dc"
+  },
+  "bleu": {
+    "metric": "SacreBLEU corpus-level BLEU",
+    "score": 21.673785068549524,
+    "version": "2.6.0",
+    "signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+    "tokenizer": "13a",
+    "references": 1,
+    "note": "Moses detokenized text; <unk> retained; no per-sentence BLEU averaging."
+  },
+  "prediction_statistics": {
+    "sentences_predicted": 8079,
+    "empty_predictions": 0,
+    "empty_prediction_rate": 0.0,
+    "total_prediction_tokens": 141139,
+    "mean_prediction_length_tokens": 17.469860131204356,
+    "prediction_unk_tokens": 8928,
+    "prediction_sentences_with_unk": 3964,
+    "prediction_sentences_with_unk_rate": 0.4906547840079218,
+    "prediction_unk_token_rate": 0.06325678940618823,
+    "sentences_reaching_max_decode_length": 0,
+    "max_decode_steps": 256,
+    "generated_pad_tokens": 0,
+    "generated_bos_tokens": 0
+  },
+  "source_oov_statistics": {
+    "source_unk_tokens": 2741,
+    "source_sentences_with_unk": 1973,
+    "source_unk_token_rate": 0.017550037776440305,
+    "definition": "Source tokens mapped to UNK by the fixed Step 3 vocabulary; not generated prediction UNK."
+  },
+  "reference_oov_statistics": {
+    "reference_unk_tokens": 6736,
+    "reference_sentences_with_unk": 3880,
+    "reference_unk_token_rate": 0.04516591904196756,
+    "definition": "Reference tokens mapped to UNK by the fixed Step 3 vocabulary; distinct from prediction UNK."
+  },
+  "inference": {
+    "device": "cuda",
+    "gpu_name": "Tesla T4",
+    "batch_size": 32,
+    "max_decode_steps": 256,
+    "amp": false,
+    "mode": "model.eval() + torch.inference_mode()",
+    "teacher_forcing": false,
+    "total_time_seconds": 30.451606439999978,
+    "sentences_per_second": 265.3062003779137
+  },
+  "input_sha256": {
+    "test_encoded.jsonl": "3243d6081588ef740d7c98750bf3c685181bdab3bd7eb1f14e0b4f81f13b02dc",
+    "vocab_en.json": "84f224145eb55c3bcb63b9ce6170f14b97c05eb3a0d8a6cee08e7956dbf9fe45",
+    "vocab_de.json": "27ff05406bb0e1cb965cdb7d95512eec782dabb7135da30fc9f0d959dc9be13e",
+    "best.pt": "905c7f5625f8dbb247aacffb74a98fc90081e1353a6f9ada9ae623f318a347df",
+    "seq2seq_attention.py": "323e45134d11de99f7579a45d5829b7f784420674b28de48d553a11167292745",
+    "lstm_attention.yaml": "a1d7aafb92694723a4264b64453da7f3e52d38735726dd7bc35359ca0cf5d85b"
+  },
+  "b5_audit_note": "B5 summary.json had JSONDecodeError: Extra data; it was not read or modified. best.pt metadata and history.csv were independently cross-checked.",
+  "test_used_for_training_or_checkpoint_selection": false
+}

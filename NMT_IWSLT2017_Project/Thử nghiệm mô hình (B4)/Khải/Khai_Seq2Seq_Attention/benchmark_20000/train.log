@@ -1,0 +1,2 @@
+Epoch 1/2 | Train Loss: 6.2735 | Val Loss: 5.7705 | Train: 2m08s | Validation: 0m02s | Total: 2m09s | VRAM: 4.94 GB | Best checkpoint saved
+Epoch 2/2 | Train Loss: 5.6826 | Val Loss: 5.3057 | Train: 2m07s | Validation: 0m03s | Total: 2m10s | VRAM: 4.97 GB | Best checkpoint saved

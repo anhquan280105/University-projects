@@ -1,0 +1,27 @@
+BÁO CÁO CHẠY THỬ TN2 — SEQ2SEQ LSTM + BAHDANAU ATTENTION
+GPU: Tesla T4 | PyTorch 2.14.1+cu130 | AMP fp16: True | seed 42 | batch size 64
+
+TN2 — 20,000 train / 888 validation / 2 epoch
+- Validation: sử dụng toàn bộ tập validation chính thức hiện có.
+- Embedding: 256
+- Hidden: 512
+- Layers: 2
+- Dropout: 0.3
+- Attention: Bahdanau
+- Số tham số: 55,045,940 (55.05M)
+- Optimizer: Adam | Learning rate: 0.001
+- Teacher forcing: 0.5
+- Loss: CrossEntropy trung bình theo token không phải PAD.
+
+Train loss theo epoch: 6.273 / 5.683
+Val loss theo epoch:   5.770 / 5.306
+Thời gian từng epoch:  2m09s / 2m10s
+
+Tổng thời gian Train: 4m15s
+Tổng thời gian Validation: 0m04s
+Tổng thời gian Epoch: 4m20s
+Thời gian toàn phiên: 4m21s
+VRAM đỉnh: 4.97 GB
+
+Checkpoint best: epoch 2, 209.99 MB (chỉ trọng số)
+Checkpoint path: /content/drive/MyDrive/NMT_IWSLT2017_Project/Thử nghiệm mô hình/Khai_Seq2Seq_Attention/benchmark_20000/best_model.pt

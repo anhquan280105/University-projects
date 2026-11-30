@@ -1,0 +1,30 @@
+{
+  "member": "dat",
+  "model": "Transformer Main",
+  "created_at": "2026-11-13T16:45:33",
+  "project_directory": "/content/drive/MyDrive/NMT_IWSLT2017_Project",
+  "backup_directory": "/content/drive/MyDrive/NMT_IWSLT2017_Project/members/dat/original",
+  "requested_source_paths": [
+    "checkpoints/transformer/transformer_main",
+    "results/train_logs/transformer_main",
+    "results/evaluation/transformer_main",
+    "results/cross_check_transformer_main",
+    "Thử nghiệm mô hình (B4)/Đạt",
+    "configs/transformer.yaml",
+    "src/train_transformer.py",
+    "src/models/transformer.py",
+    "data/features/vocab_en.json",
+    "data/features/vocab_de.json",
+    "data/features/feature_config.json",
+    "notebook/Transformer_Main_Final_Verification.ipynb",
+    "notebook/Evaluate_Transformer_Main.ipynb"
+  ],
+  "missing_source_paths": [],
+  "source_file_count": 42,
+  "copied_file_count": 42,
+  "sha256_verified_count": 42,
+  "sha256_failed_count": 0,
+  "total_size_bytes": 1001421452,
+  "total_size_gb": 0.9326,
+  "status": "PASS"
+}

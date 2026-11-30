@@ -1,0 +1,35 @@
+[
+  {
+    "step": 1,
+    "chosen_id": 3,
+    "chosen_token": "<eos>",
+    "eos_probability": 0.13766519725322723,
+    "top5": [
+      {
+        "id": 3,
+        "token": "<eos>",
+        "probability": 0.13766519725322723
+      },
+      {
+        "id": 239,
+        "token": "Eine",
+        "probability": 0.0945262536406517
+      },
+      {
+        "id": 219,
+        "token": "So",
+        "probability": 0.09287227690219879
+      },
+      {
+        "id": 4602,
+        "token": "Irgendwie",
+        "probability": 0.05866677686572075
+      },
+      {
+        "id": 1,
+        "token": "<unk>",
+        "probability": 0.05443048104643822
+      }
+    ]
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "LSTM": {
+    "source": "members/nhung/original/B5/src/models/seq2seq_lstm.py",
+    "checkpoint": "members/nhung/original/B5/checkpoints/lstm_no_attention_nhung_official/best.pt",
+    "vocab": "members/nhung/original/B5/data/features",
+    "expected_params": 38110516,
+    "expected_epoch": 13,
+    "expected_hash": null,
+    "source_hash": [
+      "sha256",
+      "3a4cdad69712c400c5d95a42f6b1b0c798ee1cfd6ecdd68447d90b18461768ea"
+    ],
+    "checkpoint_hash": [
+      "sha256",
+      "c3c90bd2f2f03d947ab6fa6e9354a5d63719f198d5d796a2128f3fb12ccf036f"
+    ]
+  },
+  "Bahdanau": {
+    "source": "members/khai/original/B5/src/models/seq2seq_attention.py",
+    "checkpoint": "members/khai/original/B5/checkpoints/lstm_attention_khai_official_rerun_20261114/best.pt",
+    "vocab": "data/features",
+    "expected_params": 55045940,
+    "expected_epoch": 14,
+    "expected_hash": [
+      "sha256",
+      "905c7f5625f8dbb247aacffb74a98fc90081e1353a6f9ada9ae623f318a347df"
+    ],
+    "source_sha": "323e45134d11de99f7579a45d5829b7f784420674b28de48d553a11167292745",
+    "source_hash": [
+      "sha256",
+      "323e45134d11de99f7579a45d5829b7f784420674b28de48d553a11167292745"
+    ],
+    "checkpoint_hash": [
+      "sha256",
+      "905c7f5625f8dbb247aacffb74a98fc90081e1353a6f9ada9ae623f318a347df"
+    ]
+  },
+  "Transformer": {
+    "source": "members/dat/original/src/models/transformer.py",
+    "checkpoint": "members/dat/original/checkpoints/transformer/transformer_main/best.pt",
+    "vocab": "members/dat/original/data/features",
+    "expected_params": 62299444,
+    "expected_epoch": 17,
+    "expected_hash": [
+      "md5",
+      "1f39d3d7932ed799935a462218578f9b"
+    ],
+    "source_hash": [
+      "sha256",
+      "6e65d61730df834f88d2ced3e0d0807e6fa3b44af6adf03ad7e5871431fb1967"
+    ],
+    "checkpoint_hash": [
+      "md5",
+      "1f39d3d7932ed799935a462218578f9b"
+    ]
+  }
+}

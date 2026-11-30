@@ -1,0 +1,26 @@
+{
+  "mode": "smoke",
+  "device": "cpu",
+  "use_amp": false,
+  "seed": 42,
+  "train_samples": 128,
+  "val_samples": 64,
+  "epochs": 1,
+  "trainable_parameters": 38110516,
+  "best_val_loss": 10.232192737430168,
+  "best_val_ppl": 27783.364948543585,
+  "train_losses": [
+    10.296441491168478
+  ],
+  "val_losses": [
+    10.232192737430168
+  ],
+  "train_times_sec": [
+    38.634321451187134
+  ],
+  "val_times_sec": [
+    1.6313412189483643
+  ],
+  "total_time_sec": 44.802260875701904,
+  "checkpoint_path": "D:\\Năm 4 (2026 - 2027)\\Kỳ 1\\Học sâu\\NMT_IWSLT2017_Project\\checkpoints\\benchmark_lstm\\smoke_best.pt"
+}

@@ -1,0 +1,2 @@
+﻿sample_id,source_en,reference_de,original_prediction,native_prediction,native_ids,trace_ids,first_chosen_token,first_eos_probability,native_immediate_eos,empty_reproduced,native_trace_text_match,batch_size
+617,Sort of.,Ungefähr.,,,[3],[3],<eos>,0.13766519725322723,True,True,True,1

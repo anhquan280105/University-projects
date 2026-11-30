@@ -1,0 +1,154 @@
+[
+  {
+    "path": "data/features/vocab_en.json",
+    "bytes": 601868,
+    "algorithm": "sha256",
+    "digest": "84f224145eb55c3bcb63b9ce6170f14b97c05eb3a0d8a6cee08e7956dbf9fe45",
+    "expected": "84f224145eb55c3bcb63b9ce6170f14b97c05eb3a0d8a6cee08e7956dbf9fe45",
+    "match": true
+  },
+  {
+    "path": "data/features/vocab_de.json",
+    "bytes": 643019,
+    "algorithm": "sha256",
+    "digest": "27ff05406bb0e1cb965cdb7d95512eec782dabb7135da30fc9f0d959dc9be13e",
+    "expected": "27ff05406bb0e1cb965cdb7d95512eec782dabb7135da30fc9f0d959dc9be13e",
+    "match": true
+  },
+  {
+    "path": "data/processed/validation.jsonl",
+    "bytes": 236599,
+    "algorithm": "sha256",
+    "digest": "d9dc7a6490a78f16c6741d5077fb6be13578ae7dc92745beacb28bdba1ac434e",
+    "expected": null,
+    "match": null
+  },
+  {
+    "path": "data/features/validation_encoded.jsonl",
+    "bytes": 201755,
+    "algorithm": "sha256",
+    "digest": "1099c02e940549e2843402c2d1b95ae5c10378819695789230f5e0aa4ac315ef",
+    "expected": null,
+    "match": null
+  },
+  {
+    "path": "members/nhung/original/B5/data/features/vocab_en.json",
+    "bytes": 601868,
+    "algorithm": "sha256",
+    "digest": "84f224145eb55c3bcb63b9ce6170f14b97c05eb3a0d8a6cee08e7956dbf9fe45",
+    "expected": null,
+    "match": null
+  },
+  {
+    "path": "members/nhung/original/B5/data/features/vocab_de.json",
+    "bytes": 643019,
+    "algorithm": "sha256",
+    "digest": "27ff05406bb0e1cb965cdb7d95512eec782dabb7135da30fc9f0d959dc9be13e",
+    "expected": null,
+    "match": null
+  },
+  {
+    "path": "members/nhung/original/B5/src/models/seq2seq_lstm.py",
+    "bytes": 6347,
+    "algorithm": "sha256",
+    "digest": "3a4cdad69712c400c5d95a42f6b1b0c798ee1cfd6ecdd68447d90b18461768ea",
+    "expected": null,
+    "match": null
+  },
+  {
+    "path": "members/nhung/original/B5/checkpoints/lstm_no_attention_nhung_official/best.pt",
+    "bytes": 457367411,
+    "algorithm": "sha256",
+    "digest": "c3c90bd2f2f03d947ab6fa6e9354a5d63719f198d5d796a2128f3fb12ccf036f",
+    "expected": null,
+    "match": null
+  },
+  {
+    "path": "data/features/vocab_en.json",
+    "bytes": 601868,
+    "algorithm": "sha256",
+    "digest": "84f224145eb55c3bcb63b9ce6170f14b97c05eb3a0d8a6cee08e7956dbf9fe45",
+    "expected": null,
+    "match": null
+  },
+  {
+    "path": "data/features/vocab_de.json",
+    "bytes": 643019,
+    "algorithm": "sha256",
+    "digest": "27ff05406bb0e1cb965cdb7d95512eec782dabb7135da30fc9f0d959dc9be13e",
+    "expected": null,
+    "match": null
+  },
+  {
+    "path": "members/khai/original/B5/src/models/seq2seq_attention.py",
+    "bytes": 7228,
+    "algorithm": "sha256",
+    "digest": "323e45134d11de99f7579a45d5829b7f784420674b28de48d553a11167292745",
+    "expected": "323e45134d11de99f7579a45d5829b7f784420674b28de48d553a11167292745",
+    "match": true
+  },
+  {
+    "path": "members/khai/original/B5/checkpoints/lstm_attention_khai_official_rerun_20261114/best.pt",
+    "bytes": 220191838,
+    "algorithm": "sha256",
+    "digest": "905c7f5625f8dbb247aacffb74a98fc90081e1353a6f9ada9ae623f318a347df",
+    "expected": "905c7f5625f8dbb247aacffb74a98fc90081e1353a6f9ada9ae623f318a347df",
+    "match": true
+  },
+  {
+    "path": "members/dat/original/data/features/vocab_en.json",
+    "bytes": 601868,
+    "algorithm": "sha256",
+    "digest": "84f224145eb55c3bcb63b9ce6170f14b97c05eb3a0d8a6cee08e7956dbf9fe45",
+    "expected": null,
+    "match": null
+  },
+  {
+    "path": "members/dat/original/data/features/vocab_de.json",
+    "bytes": 643019,
+    "algorithm": "sha256",
+    "digest": "27ff05406bb0e1cb965cdb7d95512eec782dabb7135da30fc9f0d959dc9be13e",
+    "expected": null,
+    "match": null
+  },
+  {
+    "path": "members/dat/original/src/models/transformer.py",
+    "bytes": 14983,
+    "algorithm": "sha256",
+    "digest": "6e65d61730df834f88d2ced3e0d0807e6fa3b44af6adf03ad7e5871431fb1967",
+    "expected": null,
+    "match": null
+  },
+  {
+    "path": "members/dat/original/checkpoints/transformer/transformer_main/best.pt",
+    "bytes": 249297081,
+    "algorithm": "md5",
+    "digest": "1f39d3d7932ed799935a462218578f9b",
+    "expected": "1f39d3d7932ed799935a462218578f9b",
+    "match": true
+  },
+  {
+    "path": "data/processed/test.jsonl",
+    "bytes": 1851617,
+    "algorithm": "sha256",
+    "digest": "7f44da6342710be9530f003470a2cd1982b628a5a75120a2c365282db75318ab",
+    "expected": null,
+    "match": null
+  },
+  {
+    "path": "data/features/test_encoded.jsonl",
+    "bytes": 1610094,
+    "algorithm": "sha256",
+    "digest": "3243d6081588ef740d7c98750bf3c685181bdab3bd7eb1f14e0b4f81f13b02dc",
+    "expected": null,
+    "match": null
+  },
+  {
+    "path": "members/dat/original/results/evaluation/transformer_main/transformer_main_test_predictions.csv",
+    "bytes": 2517504,
+    "algorithm": "sha256",
+    "digest": "ae30a2ba7ebef56c83ed7272289dfbadc9f13404fbfffe70843d42fd54302e34",
+    "expected": null,
+    "match": null
+  }
+]

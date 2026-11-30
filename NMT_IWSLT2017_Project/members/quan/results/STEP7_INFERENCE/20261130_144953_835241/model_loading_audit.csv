@@ -1,0 +1,4 @@
+﻿model,source,checkpoint,expected_params,expected_epoch,status,constructor,checkpoint_epoch,params,state_keys
+LSTM,members/nhung/original/B5/src/models/seq2seq_lstm.py,members/nhung/original/B5/checkpoints/lstm_no_attention_nhung_official/best.pt,38110516,13,PASS,"(encoder, decoder)",13,38110516,20
+Bahdanau,members/khai/original/B5/src/models/seq2seq_attention.py,members/khai/original/B5/checkpoints/lstm_attention_khai_official_rerun_20261114/best.pt,55045940,14,PASS,"(src_vocab_size, tgt_vocab_size, embedding_dim=256, hidden_dim=512, num_layers=2, dropout=0.3, pad_id=0)",14,55045940,23
+Transformer,members/dat/original/src/models/transformer.py,members/dat/original/checkpoints/transformer/transformer_main/best.pt,62299444,17,PASS,"(src_vocab_size, tgt_vocab_size, d_model=512, n_heads=4, num_encoder_layers=6, num_decoder_layers=6, d_ff=1024, dropout=0.3, attn_dropout=0.1, max_len=256, norm_first=True, tie_output_embedding=True, pad_id=0)",17,62299444,260

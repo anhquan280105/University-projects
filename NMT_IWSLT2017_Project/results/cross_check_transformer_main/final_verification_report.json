@@ -1,0 +1,86 @@
+{
+  "overall_status": "PASS",
+  "project": "/content/drive/MyDrive/NMT_IWSLT2017_Project",
+  "checkpoint": "/content/drive/MyDrive/NMT_IWSLT2017_Project/checkpoints/transformer/transformer_main/best.pt",
+  "checkpoint_epoch": 17,
+  "model_config": {
+    "d_model": 512,
+    "n_heads": 4,
+    "num_encoder_layers": 6,
+    "num_decoder_layers": 6,
+    "d_ff": 1024,
+    "dropout": 0.3,
+    "attn_dropout": 0.1,
+    "max_len": 256,
+    "norm_first": true,
+    "tie_output_embedding": true
+  },
+  "src_vocab_size": 30004,
+  "tgt_vocab_size": 30004,
+  "trainable_parameters": 62299444,
+  "summary_num_params": 62299444,
+  "strict_load": {
+    "missing_keys": [],
+    "unexpected_keys": []
+  },
+  "inference_smoke_test": [
+    {
+      "source_en": "The weather is very nice today.",
+      "translation_de": "Das Wetter ist heute sehr nett.",
+      "generated_tokens": 8,
+      "contains_eos": true,
+      "all_ids_in_vocab": true
+    },
+    {
+      "source_en": "I would like to learn a new language.",
+      "translation_de": "Ich würde gerne eine neue Sprache lernen.",
+      "generated_tokens": 9,
+      "contains_eos": true,
+      "all_ids_in_vocab": true
+    },
+    {
+      "source_en": "The students are working on a research project.",
+      "translation_de": "Die Studenten arbeiten an einem <unk>.",
+      "generated_tokens": 8,
+      "contains_eos": true,
+      "all_ids_in_vocab": true
+    }
+  ],
+  "checks": [
+    {
+      "check": "Load config and vocab",
+      "status": "PASS",
+      "detail": "EN=30004, DE=30004"
+    },
+    {
+      "check": "Special token IDs",
+      "status": "PASS",
+      "detail": "{'<pad>': 0, '<unk>': 1, '<bos>': 2, '<eos>': 3}"
+    },
+    {
+      "check": "Checkpoint best loaded",
+      "status": "PASS",
+      "detail": "epoch=17"
+    },
+    {
+      "check": "Strict state_dict load",
+      "status": "PASS",
+      "detail": "missing=[]; unexpected=[]"
+    },
+    {
+      "check": "Trainable parameter count",
+      "status": "PASS",
+      "detail": "model=62299444; summary=62299444"
+    },
+    {
+      "check": "Greedy decoding produced 3 outputs",
+      "status": "PASS",
+      "detail": "rows=3"
+    },
+    {
+      "check": "Generated IDs within target vocab",
+      "status": "PASS",
+      "detail": "[True, True, True]"
+    }
+  ]
+}

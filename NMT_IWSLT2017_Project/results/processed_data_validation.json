@@ -1,0 +1,26 @@
+{
+  "train": {
+    "split": "train",
+    "total": 206112,
+    "invalid_json": 0,
+    "invalid_structure": 0,
+    "empty_text": 0,
+    "passed": true
+  },
+  "validation": {
+    "split": "validation",
+    "total": 888,
+    "invalid_json": 0,
+    "invalid_structure": 0,
+    "empty_text": 0,
+    "passed": true
+  },
+  "test": {
+    "split": "test",
+    "total": 8079,
+    "invalid_json": 0,
+    "invalid_structure": 0,
+    "empty_text": 0,
+    "passed": true
+  }
+}

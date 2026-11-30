@@ -1,0 +1,4 @@
+﻿split,source_rows,saved_rows,row_count_matches,mismatched_records,invalid_json_lines,records_missing_en_or_de,records_with_empty_translation,file_size_bytes,sha256,exact_match
+train,206112,206112,True,0,0,0,0,48850104,163c928411d53d527435c5a1ddaab7fcd159afe2684963782fda87bf0e1d0740,True
+validation,888,888,True,0,0,0,0,237804,a93ce54865e69cb9d07845f854eafc2c6717f130e6fcb42d4458991431e05f59,True
+test,8079,8079,True,0,0,0,0,1853530,45a69654a759953031d17f3f3d76761fc782ea6111915e008340688ffd558429,True

@@ -1,0 +1,22 @@
+{
+  "project": "Neural Machine Translation - IWSLT 2017",
+  "dataset_repository": "IWSLT/iwslt2017",
+  "dataset_config": "iwslt2017-en-de",
+  "source_language": "English",
+  "target_language": "German",
+  "download_time_utc": "2026-10-24T08:00:25.165023+00:00",
+  "split_counts": {
+    "train": 206112,
+    "test": 8079,
+    "validation": 888
+  },
+  "verification_summary": {
+    "all_splits_exact_match": true,
+    "verification_report": "/content/drive/MyDrive/NMT_IWSLT2017_Project/results/verification_report.json"
+  },
+  "data_files": {
+    "train": "/content/drive/MyDrive/NMT_IWSLT2017_Project/data/raw/train.jsonl",
+    "test": "/content/drive/MyDrive/NMT_IWSLT2017_Project/data/raw/test.jsonl",
+    "validation": "/content/drive/MyDrive/NMT_IWSLT2017_Project/data/raw/validation.jsonl"
+  }
+}

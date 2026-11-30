@@ -1,0 +1,53 @@
+{
+  "train": {
+    "split": "train",
+    "input_file": "/content/drive/MyDrive/NMT_IWSLT2017_Project/data/raw/train.jsonl",
+    "output_file": "/content/drive/MyDrive/NMT_IWSLT2017_Project/data/processed/train.jsonl",
+    "total_input": 206112,
+    "invalid_json": 0,
+    "invalid_structure": 0,
+    "empty_pairs": 0,
+    "too_long_pairs": 0,
+    "duplicate_pairs_reported": 1701,
+    "saved_count": 206112,
+    "en_avg_words": 17.314042850489056,
+    "de_avg_words": 16.03894484552088,
+    "en_max_words": 92,
+    "de_max_words": 85,
+    "max_words_setting": null
+  },
+  "validation": {
+    "split": "validation",
+    "input_file": "/content/drive/MyDrive/NMT_IWSLT2017_Project/data/raw/validation.jsonl",
+    "output_file": "/content/drive/MyDrive/NMT_IWSLT2017_Project/data/processed/validation.jsonl",
+    "total_input": 888,
+    "invalid_json": 0,
+    "invalid_structure": 0,
+    "empty_pairs": 0,
+    "too_long_pairs": 0,
+    "duplicate_pairs_reported": 5,
+    "saved_count": 888,
+    "en_avg_words": 19.59572072072072,
+    "de_avg_words": 18.55855855855856,
+    "en_max_words": 77,
+    "de_max_words": 76,
+    "max_words_setting": null
+  },
+  "test": {
+    "split": "test",
+    "input_file": "/content/drive/MyDrive/NMT_IWSLT2017_Project/data/raw/test.jsonl",
+    "output_file": "/content/drive/MyDrive/NMT_IWSLT2017_Project/data/processed/test.jsonl",
+    "total_input": 8079,
+    "invalid_json": 0,
+    "invalid_structure": 0,
+    "empty_pairs": 0,
+    "too_long_pairs": 0,
+    "duplicate_pairs_reported": 72,
+    "saved_count": 8079,
+    "en_avg_words": 16.499690555761852,
+    "de_avg_words": 15.638074019061765,
+    "en_max_words": 100,
+    "de_max_words": 89,
+    "max_words_setting": null
+  }
+}

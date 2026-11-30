@@ -1,0 +1,33 @@
+﻿item,status,detail
+Config/d_model,PASS,expected=512; actual=512
+Config/attention_heads,WARNING,expected=4; actual=None
+Config/encoder_layers,PASS,expected=6; actual=6
+Config/decoder_layers,PASS,expected=6; actual=6
+Config/d_ff,PASS,expected=1024; actual=1024
+Config/dropout,PASS,expected=0.3; actual=0.3
+Config/attention_dropout,PASS,expected=0.1; actual=0.1
+Config/norm_first,PASS,expected=True; actual=True
+Config/tie_output_embedding,PASS,expected=True; actual=True
+Config/learning_rate,PASS,expected=0.0005; actual=0.0005
+Config/weight_decay,PASS,expected=0.0001; actual=0.0001
+Config/warmup_steps,PASS,expected=4000; actual=4000
+Config/max_tokens_per_batch,PASS,expected=4096; actual=4096
+Config/label_smoothing,PASS,expected=0.0; actual=0.0
+Config/max_epochs,PASS,expected=20; actual=20
+Config/early_stopping_patience,PASS,expected=5; actual=5
+Config/clip_grad_norm,PASS,expected=1.0; actual=1.0
+Data/train_encoded.jsonl,PASS,expected=206112; actual=206112
+Data/validation_encoded.jsonl,PASS,expected=888; actual=888
+Data/test_encoded.jsonl,PASS,expected=8079; actual=8079
+Training log,PASS,/content/drive/MyDrive/NMT_IWSLT2017_Project/results/train_logs/transformer_main/history.csv
+Checkpoint state_dict,PASS,/content/drive/MyDrive/NMT_IWSLT2017_Project/checkpoints/transformer/transformer_main/best.pt
+Source/TokenBucketSampler,WARNING,Static code scan only
+Source/set_epoch(),WARNING,Static code scan only
+Source/Warmup/LR scheduler,WARNING,Static code scan only
+Source/Causal mask,WARNING,Static code scan only
+Source/Padding mask,WARNING,Static code scan only
+Source/AMP/autocast,WARNING,Static code scan only
+Source/Gradient clipping,WARNING,Static code scan only
+Source/Loss ignore PAD,WARNING,Static code scan only
+Source/Early stopping,WARNING,Static code scan only
+Source/Checkpoint save,WARNING,Static code scan only

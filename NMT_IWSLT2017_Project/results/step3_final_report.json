@@ -1,0 +1,38 @@
+{
+  "step": 3,
+  "description": "EDA and Feature Engineering",
+  "tokenizer": "MosesTokenizer via sacremoses",
+  "source_language": "en",
+  "target_language": "de",
+  "vocab_size_en": 30004,
+  "vocab_size_de": 30004,
+  "special_tokens": {
+    "<pad>": 0,
+    "<unk>": 1,
+    "<bos>": 2,
+    "<eos>": 3
+  },
+  "checks": {
+    "train": {
+      "original_pairs": 206112,
+      "tokenized_pairs": 206112,
+      "encoded_pairs_in_memory": 206112,
+      "encoded_pairs_on_disk": 206112,
+      "passed": true
+    },
+    "validation": {
+      "original_pairs": 888,
+      "tokenized_pairs": 888,
+      "encoded_pairs_in_memory": 888,
+      "encoded_pairs_on_disk": 888,
+      "passed": true
+    },
+    "test": {
+      "original_pairs": 8079,
+      "tokenized_pairs": 8079,
+      "encoded_pairs_in_memory": 8079,
+      "encoded_pairs_on_disk": 8079,
+      "passed": true
+    }
+  }
+}

@@ -1,0 +1,33 @@
+NMT IWSLT2017 - BUOC 1
+============================================================
+Thoi gian UTC: 2026-10-24T08:00:25.203019+00:00
+Repository: IWSLT/iwslt2017
+Configuration: iwslt2017-en-de
+Project directory: /content/drive/MyDrive/NMT_IWSLT2017_Project
+
+SO LUONG MAU:
+train: source=206112, saved=206112, exact_match=True
+validation: source=888, saved=888, exact_match=True
+test: source=8079, saved=8079, exact_match=True
+
+All splits exact match: True
+
+FILES TRONG THU MUC DU AN:
+NMT_IWSLT2017_Full_Pipeline.ipynb | 0.06 MB
+README.txt | 0.00 MB
+data/processed/test.jsonl | 1.77 MB
+data/processed/train.jsonl | 46.58 MB
+data/processed/validation.jsonl | 0.23 MB
+data/raw/test.jsonl | 1.77 MB
+data/raw/train.jsonl | 46.59 MB
+data/raw/validation.jsonl | 0.23 MB
+lo_trinh_7_buoc_va_cau_truc_thu_muc_nmt_iwslt2017.txt | 0.01 MB
+results/dataset_report.json | 0.00 MB
+results/preprocessing_report.json | 0.00 MB
+results/preprocessing_summary.csv | 0.00 MB
+results/processed_data_validation.json | 0.00 MB
+results/raw_data_overview.json | 0.00 MB
+results/run_log.txt | 0.00 MB
+results/sample_preview.txt | 0.00 MB
+results/split_summary.csv | 0.00 MB
+results/verification_report.json | 0.00 MB

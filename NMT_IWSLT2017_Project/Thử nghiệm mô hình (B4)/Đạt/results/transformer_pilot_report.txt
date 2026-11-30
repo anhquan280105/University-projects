@@ -1,0 +1,37 @@
+BÁO CÁO CHẠY THỬ — TRANSFORMER ENCODER-DECODER
+GPU: Tesla T4 | PyTorch 2.14.1+cu130 | AMP fp16: True | seed 42 | batch size 64
+Loss: cross-entropy trung bình theo token (bỏ PAD), không label smoothing.
+
+TN1 — 3.000 train / 500 val / 3 epoch
+- transformer_small (20.9M tham số)
+  train loss theo epoch: 9.371 / 6.814 / 6.127
+  val loss theo epoch:   7.802 / 6.322 / 6.101
+  thời gian từng epoch:  0m04s / 0m03s / 0m03s | tổng: 0m11s
+  VRAM đỉnh: 1.55 GB | checkpoint best: epoch 3, 80 MB (chỉ trọng số)
+- transformer (62.3M tham số)
+  train loss theo epoch: 8.524 / 6.277 / 5.927
+  val loss theo epoch:   6.690 / 6.155 / 5.990
+  thời gian từng epoch:  0m09s / 0m09s / 0m08s | tổng: 0m26s
+  VRAM đỉnh: 3.53 GB | checkpoint best: epoch 3, 238 MB (chỉ trọng số)
+
+TN2 — 20.000 train / 888 val / 2 epoch
+- transformer_small (20.9M tham số)
+  train loss theo epoch: 6.641 / 5.548
+  val loss theo epoch:   5.666 / 5.290
+  thời gian từng epoch:  0m23s / 0m20s | tổng: 0m43s
+  VRAM đỉnh: 1.54 GB | checkpoint best: epoch 2, 80 MB (chỉ trọng số)
+- transformer (62.3M tham số)
+  train loss theo epoch: 6.299 / 5.238
+  val loss theo epoch:   5.489 / 4.997
+  thời gian từng epoch:  0m50s / 0m51s | tổng: 1m41s
+  VRAM đỉnh: 3.50 GB | checkpoint best: epoch 2, 238 MB (chỉ trọng số)
+
+Ước tính huấn luyện đầy đủ (206.112 câu train, từ TN2):
+- transformer_small: ~3m25s/epoch -> 10 epoch ~34m10s, 20 epoch ~1h08m
+- transformer: ~8m30s/epoch -> 10 epoch ~1h25m, 20 epoch ~2h50m
+
+Ghi chú:
+- Validation IWSLT2017 en-de chỉ có 888 câu nên TN2 dùng toàn bộ 888.
+- Tập con chọn ngẫu nhiên với seed 42; chỉ số lưu ở data/subsets/.
+- Warmup rút xuống 100 bước cho chạy thử (config chính: 4.000).
+- Đây là số đo tài nguyên, không dùng để so sánh chất lượng mô hình.
